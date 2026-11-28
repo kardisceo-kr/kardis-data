@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
     {
@@ -58,6 +58,17 @@
       "verified": true
     },
     {
+      "iso3": "NPL",
+      "date": "2026-11-19",
+      "cat": "경제",
+      "title": "네팔 중앙은행 3개월 통계: 물가 6.37%로 상승, 해외송금 27% 증가, 무역적자 확대",
+      "summary": "네팔 중앙은행의 2026/27 회계연도 첫 3개월(10월 중순 기준) 통계에서 소비자물가는 전년 대비 6.37%(전년 동기 1.47%)였다. 해외송금은 루피 기준 27.2% 늘었고 총외환보유액은 273.9억 달러로 수입 17.2개월분이다. 상품수입이 38.2% 늘어 무역적자는 34.7% 확대됐고, 브렌트유는 배럴당 119달러대로 집계됐다.",
+      "source": "네팔 중앙은행(NRB)",
+      "url": "https://www.nrb.org.np/red/current-macroeconomic-and-financial-situation-english-based-on-three-months-data-of-2026-27/",
+      "why": "물가 상승과 수입 증가가 사업비 단가·현지 조달 비용에 미치는 영향을 계획 예산에서 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
       "iso3": "IDN",
       "date": "2026-11-18",
       "cat": "경제",
@@ -77,6 +88,17 @@
       "source": "가나 중앙은행(BoG)",
       "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/MPC-Press-Release-November-2026.pdf",
       "why": "금리 인하와 외환보유액 감소가 계약 통화 환산, 현지 조달 단가, 사업비 집행 환율 가정에 미치는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "SEN",
+      "date": "2026-11-18",
+      "cat": "정치",
+      "title": "세네갈 국회, 2027년 예산안 1부 본회의 부결…2부 심의 중단",
+      "summary": "세네갈 국회는 11월 18일 2027년 재정법안 1부(세입·세출 한도·국가채무 차입)를 본회의에서 부결했다. 보도에 따라 반대 126~128표, 찬성 18표로 집계가 다르다. 손코 국회의장은 1부가 통과되기 전에는 2부를 상정할 수 없다고 밝혔고, 정부는 재원 조달 지연 가능성을 언급했다.",
+      "source": "APS(allAfrica 전재)",
+      "url": "https://fr.allafrica.com/stories/202611190163.html",
+      "why": "예산 공백이 길어질 경우 정부 대응자금 집행과 IMF 프로그램 일정이 지연될 수 있어 사업 재원 흐름 점검이 필요하다.",
       "verified": true
     },
     {
@@ -165,6 +187,17 @@
       "source": "The Star (말레이시아)",
       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/17/cambodia-canada-ink-deals-on-trade-financial-intelligence-exchange",
       "why": "무역·금융정보 협력 MOU가 송금·자금 이체 절차에 주는 영향을 확인할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "LAO",
+      "date": "2026-11-16",
+      "cat": "한국ODA",
+      "title": "라오스 총리, 제3차 메콩-한국 정상회의서 연계성·디지털·녹색 협력 요청",
+      "summary": "살름사이 꼼마싯 라오스 총리는 11월 16일 마닐라에서 열린 제3차 메콩-한국 정상회의에서 역내 연계성, 디지털 전환, 녹색 성장 투자를 강조했다. 회의는 공동의장 성명을 채택했고 2027~2031 행동계획의 7대 중점분야를 논의했으며, 메콩-한국 협력기금의 성과가 평가됐다. 구체적 지원 금액은 보도되지 않았다.",
+      "source": "The Star(Vientiane Times 인용)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/19/laos-calls-for-stronger-links-digital-and-green-cooperation-at-mekong-south-korea-summit",
+      "why": "2027~2031 행동계획의 중점분야가 라오스 대상 사업 설계와 맞는지 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -297,6 +330,17 @@
       "source": "Citi Newsroom",
       "url": "https://www.citinewsroom.com/2026/11/government-targets-5-2-growth-6-months-of-import-cover-in-2027/",
       "why": "가나 사업의 2027년 예산 배정·대응자금 계획이 새 예산 항목과 맞는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "PER",
+      "date": "2026-11-12",
+      "cat": "경제",
+      "title": "페루 중앙은행, 기준금리 4.25%에서 4.50%로 인상…10월 물가 5.3%",
+      "summary": "페루 중앙은행 이사회는 11월 통화정책에서 기준금리를 0.25%p 올려 4.50%로 정했다. 10월 연간 물가는 5.3%로 9월(4.5%)보다 올랐고 근원물가는 4.6%였다. 다음 통화정책 회의는 12월 10일이며, 중앙은행은 엘니뇨와 중동 긴장이 물가를 더 오래 높일 수 있다고 밝혔다.",
+      "source": "Andina(페루 국영통신)",
+      "url": "https://andina.pe/agencia/noticia-bcr-eleva-tasa-interes-referencia-a-450-inflacion-1099738.aspx",
+      "why": "물가 상승과 금리 인상이 현지 조달 단가와 환율 가정에 미치는 영향을 예산 계획에서 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -2193,22 +2237,22 @@
     }
   ],
   "checked": {
-    "NPL": "2026-11-23",
+    "NPL": "2026-11-28",
     "GHA": "2026-11-24",
     "EGY": "2026-11-25",
     "KHM": "2026-11-26",
     "AZE": "2026-11-26",
     "PAK": "2026-11-27",
-    "LAO": "2026-11-24",
+    "LAO": "2026-11-28",
     "KGZ": "2026-11-24",
     "MNG": "2026-11-25",
     "RWA": "2026-11-25",
     "BGD": "2026-11-26",
     "UGA": "2026-11-26",
-    "VNM": "2026-11-23",
-    "SEN": "2026-11-23",
-    "UZB": "2026-11-23",
-    "PER": "2026-11-23",
+    "VNM": "2026-11-28",
+    "SEN": "2026-11-28",
+    "UZB": "2026-11-28",
+    "PER": "2026-11-28",
     "PHL": "2026-11-24",
     "ETH": "2026-11-24",
     "IDN": "2026-11-25",

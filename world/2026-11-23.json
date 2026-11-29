@@ -1,0 +1,250 @@
+{
+ "updated": "2026-11-23",
+ "period": "2026-11-16 ~ 2026-11-22",
+ "lead": "COP31이 결정문을 채택하지 못하고 11월 22일 끝났고, WHO는 에볼라를 국제공중보건비상사태로 유지했으며, WFP는 2027년 지원 목표를 9,100만 명으로 낮췄고, 독일 의회 예산위원회가 확정한 2027년 개발협력 예산(95.8억 유로)이 이번 주 본회의 표결을 앞두고 있으며, 브렌트유는 11월 16일 95.36달러에서 20일 91~93달러로 내렸다.",
+ "items": [
+  {
+   "cat": "기후·재난",
+   "title": "COP31, 총괄 결정문 채택 없이 폐막…차기 COP32는 에티오피아 아디스아바바",
+   "summary": "튀르키예 안탈리아에서 11월 9일 개막한 제31차 유엔기후변화협약 당사국총회(COP31)는 예정보다 이틀 늦은 11월 22일 결정문을 채택하지 못한 채 끝났다. 무라트 쿠룸 의장은 문안에 합의가 없어 해당 결정들을 채택하지 않았다고 밝혔고, 유럽연합(EU)은 화석연료 언급이 없는 총괄 결정문을 받아들일 수 없다며 공식 반대했으며 파나마도 결과에 반대했다. 다음 당사국총회(COP32)는 에티오피아 아디스아바바에서 열린다.",
+   "date": "2026-11-22",
+   "channels": [
+    "국제 규범·의제",
+    "공여 재원"
+   ],
+   "countries": [
+    "ETH"
+   ],
+   "why": "기후 적응·에너지 전환 요소가 있는 사업에서 이번 총회 결정문을 근거로 쓰려던 지표·문구가 있는지, 있다면 기존 파리협정·상대국 NDC 기준으로 유지되는지 점검합니다.",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/11/1168855"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "cat": "보건",
+   "title": "WHO, 에볼라 국제공중보건비상사태 유지…콩고민주공화국 확진 11,613명",
+   "summary": "WHO는 11월 17일 열린 제3차 국제보건규칙(IHR) 긴급위원회 권고에 따라 11월 18일 분디부교 바이러스 에볼라가 계속 국제공중보건비상사태(PHEIC)에 해당한다고 결정했다. 11월 20일 발표한 질병 발생 소식에 따르면 11월 17일까지 콩고민주공화국 확진 11,613명, 사망 5,678명이며 8개 주 68개 보건구역에서 발생했고, 케냐(확진 9명, 사망 2명)와 나이지리아(1명)는 신규 환자 없이 42일 종식 확인 기간에 있다. WHO는 콩고민주공화국의 위험을 '매우 높음', 케냐·나이지리아를 '높음'으로 평가했고 여행·교역 제한을 권고하지 않았다.",
+   "date": "2026-11-20",
+   "channels": [
+    "현장 안전"
+   ],
+   "countries": [
+    "KEN",
+    "UGA"
+   ],
+   "why": "케냐·우간다 사업에서 파견 인력의 검역·이동 절차와 접경 지역 사업의 감염 예방 물품·비상 연락 체계를 점검합니다.",
+   "sources": [
+    {
+     "name": "WHO 질병 발생 소식(DON630)",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/11/1168827"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "cat": "분쟁",
+   "title": "WFP 2027년 호소: 지원 목표 9,100만 명(2026년 1억 1,000만 명), 필요 재원 120억 달러",
+   "summary": "유엔세계식량계획(WFP)은 11월 20일 2027년 호소를 발표하고 9,100만 명 지원에 120억 달러가 필요하다고 밝혔다. 2026년에는 1억 1,000만 명 지원을 목표로 130억 달러를 호소했으나 절반가량만 확보됐다. WFP는 급성·심각한 기아에 처한 인구를 2억 6,600만 명으로 집계했고 수단을 기근 위험 국가로 들었다.",
+   "date": "2026-11-20",
+   "channels": [
+    "공여 재원",
+    "현장 안전"
+   ],
+   "countries": [],
+   "why": "WFP 등 다자기구와 함께하는 식량·영양·인도적 지원 사업에서 2027년 협력 기관의 수혜자 범위·배분 계획이 바뀌는지와 공동 재원 가정을 점검합니다.",
+   "sources": [
+    {
+     "name": "The Daily Star(로이터)",
+     "url": "https://www.thedailystar.net/news/world/news/un-cuts-food-aid-target-despite-looming-hunger-crisis-4329206"
+    },
+    {
+     "name": "Arab News(로이터)",
+     "url": "https://www.arabnews.com/world/un-cuts-food-aid-target-despite-looming-hunger-crisis-3013187"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "cat": "정치",
+   "title": "독일 2027년 개발협력부(BMZ) 예산 95.8억 유로…2026년 100.5억 유로에서 감소, 11월 25일 본회의 표결",
+   "summary": "독일 연방하원 예산위원회는 11월 13일 2027년 예산을 확정했으며, 연방경제협력개발부(BMZ) 예산은 정부안(94.7억 유로)보다 1.1억 유로 많은 95.8억 유로로 2026년 100.5억 유로보다 적다. 정부안 기준 양자 개발협력은 약 39.1억 유로(2026년 46.4억 유로), 유엔 등 국제기구 분담금은 5.159억→4.427억 유로, 세계은행 그룹은 9.099억→약 10.9억 유로다. BMZ 예산은 11월 25일, 연방 예산 전체는 11월 27일 본회의에서 최종 표결한다.",
+   "date": "2026-11-17",
+   "channels": [
+    "공여 재원"
+   ],
+   "countries": [],
+   "why": "독일(GIZ·KfW)과 공동 또는 병행으로 추진하는 사업에서 2027년 독일 측 재원 배정과 착수 일정이 바뀌는지 점검합니다.",
+   "sources": [
+    {
+     "name": "독일 연방하원",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-entwicklung-1232316"
+    },
+    {
+     "name": "독일 연방하원(예산위원회)",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-haushalt-1231890"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "cat": "경제",
+   "title": "브렌트유 11월 16일 95.36달러→20일 91~93달러…미국 재고 증가·중동 수출 회복 보도",
+   "summary": "11월 20일 브렌트유 종가·참고가격은 집계 출처에 따라 배럴당 91.59달러(Arbiterz, 주간 종가)~92.57달러(Trading Economics)로, 11월 16일 95.36달러(Arbiterz)보다 낮았다. Trading Economics는 브렌트유가 3주 연속 주간 하락 흐름에 있다고 보도했다. 보도들은 미국 원유 재고 증가, 중동산 원유 수출 회복, 공급 과잉 전망을 하락 요인으로, 이란 관련 긴장과 호르무즈 해협 운송 위험을 지지 요인으로 들었다. kardis 지표 기준 브렌트유 10월 월평균은 125.0달러, 원/달러 환율은 11월 20일 1,339.4원이다.",
+   "date": "2026-11-20",
+   "channels": [
+    "협력국 재정·환율"
+   ],
+   "countries": [],
+   "why": "연료·운송비 비중이 큰 사업과 차량·발전기 운영 예산의 유가 단가 가정, 원화로 편성한 사업비의 환율 가정을 점검합니다.",
+   "sources": [
+    {
+     "name": "Arbiterz",
+     "url": "https://arbiterz.com/oil-prices-today-brent-crude-closes-weekly-trading-at-91-59-per-barrel"
+    },
+    {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "crises": [
+  {
+   "type": "분쟁",
+   "name": "에티오피아 북부 교전",
+   "where": "에티오피아 북부(티그라이·암하라·아파르)",
+   "countries": [
+    "ETH"
+   ],
+   "status": "ACLED는 11월 15일까지 에리트레아군이 바드메를 다시 장악했다고 보고. 11월 18일 아디 하게라이 서쪽에서 연방군과 티그라이방위군(TDF) 교전, 11월 18~19일 밤 바드메 일대 포격·드론 공격 보도. 북서부 티그라이 지휘소는 11월 17일 통행금지, 5인 이상 집회 금지, 금 채굴 중단을 발표. 상당수 보도는 확인되지 않음.",
+   "asof": "2026-11-20",
+   "source": "Critical Threats Project(ACLED 등 인용)",
+   "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-20-2026"
+  },
+  {
+   "type": "감염병",
+   "name": "에볼라(분디부교 바이러스) 유행",
+   "where": "콩고민주공화국(케냐·나이지리아 확진, 우간다 종식)",
+   "countries": [
+    "KEN",
+    "UGA"
+   ],
+   "status": "콩고민주공화국 확진 11,613명·사망 5,678명(11월 17일까지), 8개 주 68개 보건구역 중 48곳에서 전파 중. 케냐 확진 9명·사망 2명, 나이지리아 1명, 두 나라 모두 42일 종식 확인 기간. WHO는 11월 18일 국제공중보건비상사태 유지 결정.",
+   "asof": "2026-11-20",
+   "source": "WHO(DON630, 11월 20일 발표)",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+  },
+  {
+   "type": "분쟁",
+   "name": "수단 분쟁",
+   "where": "수단",
+   "countries": [],
+   "status": "WFP는 11월 20일 2027년 호소에서 수단을 기근 위험 국가로 들었음.",
+   "asof": "2026-11-20",
+   "source": "The Daily Star(로이터)",
+   "url": "https://www.thedailystar.net/news/world/news/un-cuts-food-aid-target-despite-looming-hunger-crisis-4329206"
+  },
+  {
+   "type": "분쟁",
+   "name": "걸프·호르무즈 해협 긴장",
+   "where": "걸프·호르무즈 해협 해역, 사우디아라비아",
+   "countries": [],
+   "status": "11월 20일 아시아 거래 시간에 후티의 리야드 공격 보도와 호르무즈 해협 유조선 운항 차질 보도가 나왔고, 로이터는 호르무즈 해협 통과 물동량이 전쟁 이전 수준 가까이 회복됐다고 보도.",
+   "asof": "2026-11-20",
+   "source": "5paisa(로이터 인용)",
+   "url": "https://www.5paisa.com/blog/crude-oil-price-today-20-november-2026"
+  },
+  {
+   "type": "재난",
+   "name": "가뭄",
+   "where": "볼리비아",
+   "countries": [
+    "BOL"
+   ],
+   "status": "정부가 국가 비상사태를 선포했으며, 공식 집계로 가축 7만 5천 마리 이상 폐사, 11만 4천 가구 이상 피해(UN News, 11월 9일).",
+   "asof": "2026-11-09",
+   "source": "UN News",
+   "url": "https://news.un.org/en/story/2026/11/1168763"
+  },
+  {
+   "type": "감염병",
+   "name": "콜레라 유행",
+   "where": "콩고민주공화국",
+   "countries": [],
+   "status": "WHO 사무총장은 11월 4일 콩고민주공화국에서 올해 콜레라 6만 명 넘게 발생하고 1,800명이 사망했다고 밝힘.",
+   "asof": "2026-11-04",
+   "source": "WHO",
+   "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---4-november-2026"
+  },
+  {
+   "type": "재난",
+   "name": "보테코시 강 홍수",
+   "where": "네팔",
+   "countries": [
+    "NPL"
+   ],
+   "status": "국가계획위원회는 피해·손실을 4,082.9억 루피, 복구 소요를 7,233.1억 루피로 추산(10월 29일 보도). 사망·실종 집계는 발표 시점·기관마다 달라 싣지 않음.",
+   "asof": "2026-10-29",
+   "source": "Nepal News",
+   "url": "https://english.nepalnews.com/s/business/nepal-news-evening-economic-brief-october-29-2026/"
+  },
+  {
+   "type": "분쟁",
+   "name": "파키스탄·아프가니스탄 국경 교전",
+   "where": "파키스탄·아프가니스탄 국경 지역",
+   "countries": [
+    "PAK"
+   ],
+   "status": "파키스탄 매체는 11월 2일 남와지리스탄 국경에서 아프가니스탄 측 초소에서 사격이 있었고 파키스탄군이 응사했다고 보도. 남와지리스탄 당국은 파키스탄 측 사상자는 없다고 밝힘. 아프가니스탄 측 입장과 피해는 확인되지 않음. 이번 주 새 공식 발표는 확인하지 못함.",
+   "asof": "2026-11-02",
+   "source": "Daily Pakistan",
+   "url": "https://en.dailypakistan.com.pk/02-Nov-2026/pakistan-again-hits-afghan-taliban-border-posts-amid-unprovoked-cross-border-firing"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-11-25",
+   "title": "독일 연방하원, 2027년 개발협력부(BMZ) 예산 2차 독회·표결",
+   "kind": "회의",
+   "countries": [],
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-entwicklung-1232316"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "독일 연방하원, 2027년 연방 예산 최종 표결",
+   "kind": "회의",
+   "countries": [],
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-haushalt-1231890"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "FAO 식량가격지수 11월 수치 발표",
+   "kind": "발표",
+   "countries": [],
+   "url": "https://www.fao.org/worldfoodsituation/FoodPricesIndex/en"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "미국 연방공개시장위원회(FOMC) 금리 결정(12월 8~9일)",
+   "kind": "발표",
+   "countries": [],
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "G20 정상회의(미국 플로리다 도럴, 12월 14~15일)",
+   "kind": "회의",
+   "countries": [],
+   "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+  }
+ ]
+}

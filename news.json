@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "UZB",
+      "date": "2026-12-06",
+      "cat": "경제",
+      "title": "우즈베키스탄 11월 물가 연 7.0%로 상승…월간 1.2%, 액화가스 요금 150% 인상이 영향",
+      "summary": "국가통계위원회 자료에 따르면 11월 물가는 전월 대비 1.2%, 전년 동월 대비 7.0%였다. 10월 연 6.5%에서 다시 높아졌고, 액화가스 가격이 한 번의 요금 조정으로 150% 올랐으며 채소류와 상하수도 요금도 상승했다.",
+      "source": "TAFS(우즈베키스탄 통신)·국가통계위원회",
+      "url": "https://tafs.uz/en/2026/12/06/inflation-in-uzbekistan-in-november-2026-was-1-2-for-the-month-with-the-annual-figure-falling-to-7",
+      "why": "사업비 물가 가정과 현지 운영비(연료·공공요금) 항목을 12월 예산에서 다시 점검할 필요가 있음.",
+      "verified": true
+    },
     {
       "iso3": "PHL",
       "date": "2026-12-04",
@@ -11,6 +22,50 @@
       "source": "Daily Tribune(필리핀통계청 발표 보도)",
       "url": "https://tribune.net.ph/2026/12/04/november-inflation-slows-to-74-remains-elevated",
       "why": "고물가·금리 인상기에 현지 조달 단가와 환율 가정이 사업 예산에 반영돼 있는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "VNM",
+      "date": "2026-12-03",
+      "cat": "경제",
+      "title": "베트남 11월 물가 전월 대비 1.41% 하락…연료값 인하로 전년 대비 3.14%",
+      "summary": "통계국에 따르면 11월 소비자물가는 전월보다 1.41% 내렸고 전년 동월보다 3.14% 올랐다. 휘발유가 21.5%, 경유가 5.7% 하락해 교통 부문이 10.51% 내렸고, 1~11월 평균 상승률은 4.44%다.",
+      "source": "VietnamPlus(VNA)",
+      "url": "https://en.vietnamplus.vn/consumer-price-index-falls-141-in-november-post356480.vnp",
+      "why": "10월 5%대에서 급락한 만큼 연료 가격 변동이 사업비와 물가 가정에 미치는 영향을 확인할 필요가 있음.",
+      "verified": true
+    },
+    {
+      "iso3": "PER",
+      "date": "2026-12-03",
+      "cat": "사회",
+      "title": "페루 정부, 엘니뇨 대응 일회성 지원 발표…위험지역 270만 명에 200솔, 피해 주택에 500솔",
+      "summary": "정부는 비상사태가 선포된 344개 구에 사는 빈곤층 약 269만 명에게 12월 마지막 주 200솔을 지급하겠다고 밝혔다. 엘니뇨 피해 주택에는 500솔(2회 분할)을 지급하며, 경제부는 여름철 활동 위축에 대비한 2단계 대책도 준비 중이다.",
+      "source": "라 레푸블리카",
+      "url": "https://larepublica.pe/economia/2026/12/03/gobierno-anuncia-bonos-de-s200-y-s500-por-el-nino-requisitos-y-quienes-podran-recibirlos-111165",
+      "why": "북부 해안 사업지의 접근성과 현장 일정에 대한 우기 영향을 점검할 필요가 있음.",
+      "verified": true
+    },
+    {
+      "iso3": "SEN",
+      "date": "2026-12-02",
+      "cat": "정치",
+      "title": "세네갈 손코 총리, 예산 대통령령을 '명백한 헌법 위반'으로 규정…12월 2일부터 대통령의 국회 해산 가능",
+      "summary": "손코 총리는 뉴욕타임스 인터뷰에서 대통령의 수정예산 시행령을 헌법 위반이라 비판하면서도 거리 시위는 호소하지 않았다. 채무 재조정은 필요 없다며 상환기간 연장을 주장했고, 12월 2일부터 대통령이 국회를 해산할 수 있게 됐다.",
+      "source": "Madar(뉴욕타임스 인터뷰 인용)",
+      "url": "https://eng.madar.mr/senegal/senegal-ousmane-sonko-new-york-times-budget-decree-imf-debt-2029-20261203",
+      "why": "정부 내 갈등이 예산 집행과 국제기구 협의 일정에 미칠 영향을 파트너 기관과 확인할 필요가 있음.",
+      "verified": true
+    },
+    {
+      "iso3": "VNM",
+      "date": "2026-12-02",
+      "cat": "경제",
+      "title": "베트남 정부 정례회의, 1~11월 산업생산 13%↑·FDI 집행 268억 달러…공공투자 12월 전액 집행 지시",
+      "summary": "1~11월 산업생산은 전년 대비 약 13%, 외국인직접투자 집행액은 268억 달러(13.6%↑)로 집계됐다. 정부는 4분기 성장률 12.5%, 연 물가 4.5% 안팎 목표 달성이 부담이라고 보고, 2026년 공공투자 계획 100% 집행과 지연 사업 해소를 12월 우선과제로 제시했다.",
+      "source": "VietnamPlus(VNA)",
+      "url": "https://en.vietnamplus.vn/cabinet-meeting-pushes-december-sprint-with-double-digit-growth-in-sight-for-2027-post356428.vnp",
+      "why": "연말 공공투자 집행 압박이 사업 승인·인허가 일정에 미치는 영향을 점검할 필요가 있음.",
       "verified": true
     },
     {
@@ -132,6 +187,17 @@
       "source": "안타라 통신(ANTARA)",
       "url": "https://www.antaranews.com/berita/5890055/bps-catat-inflasi-tahunan-melandai-jadi-301-persen-pada-november-2026",
       "why": "사업비 산정 때 쓰는 물가 전제와 현지 조달 단가가 최근 수치와 맞는지 점검이 필요하다.",
+      "verified": true
+    },
+    {
+      "iso3": "NPL",
+      "date": "2026-11-30",
+      "cat": "경제",
+      "title": "네팔 중앙은행, 정책금리 4.25% 유지…경기 부진·신용 증가 저조 속 '신중한 유연' 기조",
+      "summary": "중앙은행은 2026/27 회계연도 1분기 통화정책 점검에서 정책금리를 4.25%로 동결했다. 금리 상하단은 2.75~5.75%, 지급준비율은 4%로 유지했으며 공급 측 물가 압력과 외환보유액, 정부 성장 목표를 함께 고려했다고 밝혔다.",
+      "source": "카트만두 포스트",
+      "url": "https://kathmandupost.com/money/2026/11/30/nepal-rastra-bank-keeps-policy-rate-and-reserve-requirements-unchanged",
+      "why": "현지 대출·금융 여건이 파트너 기관의 자금 집행에 주는 영향을 확인할 필요가 있음.",
       "verified": true
     },
     {
@@ -2435,7 +2501,7 @@
     }
   ],
   "checked": {
-    "NPL": "2026-12-05",
+    "NPL": "2026-12-07",
     "GHA": "2026-12-06",
     "EGY": "2026-12-06",
     "KHM": "2026-12-03",
@@ -2447,10 +2513,10 @@
     "RWA": "2026-12-02",
     "BGD": "2026-12-03",
     "UGA": "2026-12-03",
-    "VNM": "2026-12-05",
-    "SEN": "2026-12-05",
-    "UZB": "2026-12-05",
-    "PER": "2026-12-05",
+    "VNM": "2026-12-07",
+    "SEN": "2026-12-07",
+    "UZB": "2026-12-07",
+    "PER": "2026-12-07",
     "PHL": "2026-12-06",
     "ETH": "2026-12-06",
     "IDN": "2026-12-02",

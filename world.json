@@ -104,17 +104,23 @@
   {
    "cat": "기후·재난",
    "title": "WMO, 기록적 엘니뇨 2027년 3월까지 지속 거의 확실…12~2월 적도 태평양 해수면 온도 평년보다 3.6℃ 높을 것으로 예측",
-   "summary": "세계기상기구(WMO)는 11월 30일 발표(12월 3일 갱신)에서 2027년 3월까지 엘니뇨가 이어질 가능성을 거의 100%, 2~4월 90%, 3~5월 80%로 제시하고, 중·동부 적도 태평양 해수면 온도가 12~2월 평균 평년보다 3.6℃ 높은 기록적 수준일 것으로 예측했다. 에콰도르에서는 IOM 집계로 8월 적색경보 이후 14만 4천 명 넘게 피해를 입었고, 국가비상기관은 주말 폭우로 1명 사망·3명 실종을 발표했다.",
+   "summary": "세계기상기구(WMO)는 11월 30일 발표(12월 3일 갱신)에서 2027년 3월까지 엘니뇨가 이어질 가능성을 거의 100%, 2~4월 90%, 3~5월 80%로 제시하고, 중·동부 적도 태평양 해수면 온도가 12~2월 평균 평년보다 3.6℃ 높은 기록적 수준일 것으로 예측했다. 페루 해양현상연구위원회(Enfen)는 12월 1일 연안 엘니뇨가 2027년 2월까지 이례적 강도, 5월까지 강한 강도를 유지하고 7월까지 이어질 것으로 발표했다. 에콰도르에서는 IOM 집계로 8월 적색경보 이후 14만 4천 명 넘게 피해를 입었고, 국가비상기관은 주말 폭우로 1명 사망·3명 실종을 발표했다.",
    "date": "2026-12-03",
    "channels": [
     "현장 안전"
    ],
-   "countries": [],
+   "countries": [
+    "PER"
+   ],
    "why": "중남미 해안·고지대와 가뭄 취약 지역 사업에서 우기·가뭄 기간의 현장 일정, 비상대응 계획, 기초선·모니터링 조사 시기를 점검합니다.",
    "sources": [
     {
      "name": "WMO",
      "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+    },
+    {
+     "name": "안디나(페루 국영통신)",
+     "url": "https://andina.pe/ingles/noticia-peru-enfen-confirms-coastal-nino-to-maintain-extraordinary-intensity-through-february-1102071.aspx"
     },
     {
      "name": "Al Jazeera",
@@ -183,15 +189,15 @@
   },
   {
    "type": "재난",
-   "name": "보테코시 강 홍수",
+   "name": "부테코시 강 홍수",
    "where": "네팔",
    "countries": [
     "NPL"
    ],
-   "status": "국가계획위원회는 피해·손실을 4,082.9억 루피, 복구 소요를 7,233.1억 루피로 추산(10월 29일 보도). 사망·실종 집계는 발표 시점·기관마다 달라 싣지 않음.",
-   "asof": "2026-10-29",
-   "source": "Nepal News",
-   "url": "https://english.nepalnews.com/s/business/nepal-news-evening-economic-brief-october-29-2026/"
+   "status": "재난위험경감관리 집행위원회(위원장 내무장관)는 11월 26일 라수와~부테코시 홍수 실종자 3,915명(내국인 3,292명, 외국인 623명)을 사망으로 선언하도록 권고. 바그마티주는 복구 재원 60억 루피 마련을 위해 미착수 자본예산을 부문별 15~20% 줄일 계획. 재무부는 12월 1일 완파 주택에 최대 80만 루피 재건 보조금을 발표.",
+   "asof": "2026-12-01",
+   "source": "Nepal News, 카트만두포스트",
+   "url": "https://english.nepalnews.com/s/main-left/nepal-news-evening-briefing-thursday-november-26-2026/"
   },
   {
    "type": "재난",

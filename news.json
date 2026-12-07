@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
     {
@@ -44,6 +44,17 @@
       "source": "라 레푸블리카",
       "url": "https://larepublica.pe/economia/2026/12/03/gobierno-anuncia-bonos-de-s200-y-s500-por-el-nino-requisitos-y-quienes-podran-recibirlos-111165",
       "why": "북부 해안 사업지의 접근성과 현장 일정에 대한 우기 영향을 점검할 필요가 있음.",
+      "verified": true
+    },
+    {
+      "iso3": "GHA",
+      "date": "2026-12-03",
+      "cat": "경제",
+      "title": "가나 의회, 12월 8일부터 회의 시간 늘려 2027년 예산 처리 서둘러",
+      "summary": "가나 의회 다수당 원내대표는 12월 3일 주간 의사일정을 발표하며 12월 8일부터 일일 회의 시간을 연장한다고 밝혔다. 2027년 예산안 심의는 아직 진행 중이며, 휴회 전 세출예산법안 통과를 목표로 각 위원회에 심의를 서둘러 달라고 요청했다.",
+      "source": "CitiNewsroom",
+      "url": "https://www.citinewsroom.com/2026/12/parliament-to-extend-sitting-hours-from-dec-8-to-fast-track-2027-budget-approval/",
+      "why": "예산 확정 시점에 따라 내년 초 정부 지출·재정 집행이 달라질 수 있어 연내 통과 여부와 사업 관련 예산 반영을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -187,6 +198,17 @@
       "source": "안타라 통신(ANTARA)",
       "url": "https://www.antaranews.com/berita/5890055/bps-catat-inflasi-tahunan-melandai-jadi-301-persen-pada-november-2026",
       "why": "사업비 산정 때 쓰는 물가 전제와 현지 조달 단가가 최근 수치와 맞는지 점검이 필요하다.",
+      "verified": true
+    },
+    {
+      "iso3": "ETH",
+      "date": "2026-12-01",
+      "cat": "정치",
+      "title": "에티오피아 북부 교전 지속…수단군 국경 병력 배치 계획, 바히르다르 공항 드론 공격 주장",
+      "summary": "미국 비영리 연구기관 크리티컬 스레츠는 11월 24~29일 티그라이 곳곳과 암하라 곤다르 일대에서 교전이 이어졌다고 정리했다. 수단군은 에티오피아 국경 알파슈가 인근에 병력 6천 명 배치를 예고했다. 암하라 무장세력이 11월 29일 바히르다르 공항 군기지를 드론으로 공격했다고 주장했으나 독립적으로 확인되지 않았다.",
+      "source": "Critical Threats Project",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026",
+      "why": "북부·서부 지역 현장 활동과 항공·육로 이동 계획은 최신 안전 정보를 확인한 뒤 조정할 필요가 있다.",
       "verified": true
     },
     {
@@ -2502,13 +2524,13 @@
   ],
   "checked": {
     "NPL": "2026-12-07",
-    "GHA": "2026-12-06",
+    "GHA": "2026-12-08",
     "EGY": "2026-12-06",
     "KHM": "2026-12-03",
     "AZE": "2026-12-03",
     "PAK": "2026-12-04",
-    "LAO": "2026-12-06",
-    "KGZ": "2026-12-05",
+    "LAO": "2026-12-08",
+    "KGZ": "2026-12-08",
     "MNG": "2026-12-06",
     "RWA": "2026-12-02",
     "BGD": "2026-12-03",
@@ -2517,8 +2539,8 @@
     "SEN": "2026-12-07",
     "UZB": "2026-12-07",
     "PER": "2026-12-07",
-    "PHL": "2026-12-06",
-    "ETH": "2026-12-06",
+    "PHL": "2026-12-08",
+    "ETH": "2026-12-08",
     "IDN": "2026-12-02",
     "BOL": "2026-12-02",
     "TZA": "2026-12-03",

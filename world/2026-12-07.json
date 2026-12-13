@@ -1,0 +1,248 @@
+{
+ "updated": "2026-12-07",
+ "period": "2026-11-30 ~ 2026-12-06",
+ "lead": "국회가 12월 2일 2027년 예산 825조원을 의결했고, OECD는 12월 3일 「국제개발협력 전망」을 발간했으며, FAO 식량가격지수는 11월 132.0으로 1.3% 내렸고, WHO는 콩고민주공화국 에볼라 확진을 12,550명(12월 2일 기준)으로 집계했으며, WMO는 엘니뇨가 2027년 3월까지 이어질 것이 거의 확실하다고 발표했다.",
+ "items": [
+  {
+   "cat": "정치",
+   "title": "국회, 2027년 예산 825조원 의결…재정경제부 예산 중 대외경제협력기금(EDCF) 1.86조원 보도",
+   "summary": "국회는 12월 2일 본회의에서 2027년도 예산안을 여야 합의로 의결했다. 총지출은 825조원으로 정부안(820조 9천억원)보다 4조 1천억원 많고(증액 10조 3천억원, 감액 6조 2천억원), 2026년 본예산 대비 증가율은 13.3%다. 영문 매체 보도에 따르면 재정경제부 예산은 정부안 39조 7천억원에서 8,890억원 감액·1,130억원 증액된 약 39조원으로 확정됐고, 이 중 EDCF에 1.86조원, 공적개발원조(ODA)에 3,570억원이 배정됐으며 EDCF 「K-AI 패키지」 첫 사업은 탄자니아의 AI·디지털 기술 교육기관 설립이다. 정부 전체 ODA 최종 규모는 이번 주 공개 자료로 확인하지 못했다.",
+   "date": "2026-12-02",
+   "channels": [
+    "공여 재원"
+   ],
+   "countries": [
+    "TZA"
+   ],
+   "why": "2027년 사업별 확정 예산을 요구액과 대조하고, 국회 심의에서 감액된 사업의 착수 시기와 연차 계획을 점검합니다.",
+   "sources": [
+    {
+     "name": "세계일보",
+     "url": "https://www.segye.com/newsView/20261202521497"
+    },
+    {
+     "name": "New Era Korea",
+     "url": "https://newerakorea.com/news/2026/12/mofe-29f54625cbdfa952"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "cat": "외교",
+   "title": "OECD, 「국제개발협력 전망」 발간…2025년 ODA 실질 23.1% 감소, 2026년 6.9% 추가 감소(OECD 6월 전망)",
+   "summary": "OECD는 12월 3일 「International Development Co-operation Outlook: Aligning Purpose and Impact」를 발간했다. 보고서는 일부 공여국이 연대와 함께 상호 이익·자국 이익을 강조하고, 남반구 국가들이 경제·전략적 자립을 지원하는 협력을 찾고 있다고 정리했다. OECD 4월 잠정치(증여등가 기준)로 2025년 DAC 회원국·준회원국 ODA는 1,743억 달러로 실질 23.1% 줄었고, OECD의 6월 2026년 전망은 순ODA 6.9% 추가 감소, 최빈국 대상 양자 ODA 10.9% 감소, 사하라 이남 아프리카 대상 양자 ODA 11.6% 감소다.",
+   "date": "2026-12-03",
+   "channels": [
+    "공여 재원",
+    "국제 규범·의제"
+   ],
+   "countries": [],
+   "why": "다자기구·공여국 공동 재원이 들어간 사업에서 2026~2027년 재원 확보 가정과 대체 재원 계획, 성과 근거 요구 수준을 점검합니다.",
+   "sources": [
+    {
+     "name": "OECD(보고서)",
+     "url": "https://www.oecd.org/en/publications/international-development-co-operation-outlook_84c05bf5-en.html"
+    },
+    {
+     "name": "OECD(ODA 전망)",
+     "url": "https://www.oecd.org/en/publications/oda-projections-for-2026-and-the-near-term_d7c74fa2-en/full-report.html"
+    },
+    {
+     "name": "Poland Insight",
+     "url": "https://polandinsight.com/oecd-development-finance-aid-cuts-68992/"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "cat": "경제",
+   "title": "FAO 식량가격지수 11월 132.0, 전월 대비 1.3% 하락…설탕 9.7%·곡물 2.8% 내리고 유제품 1.4% 올라",
+   "summary": "FAO는 12월 4일 11월 식량가격지수가 132.0으로 10월 수정치보다 1.7포인트(1.3%) 낮다고 발표했다. 곡물은 113.6(2.8% 하락), 식물성 기름은 198.3(0.5% 하락), 설탕은 109.5(9.7% 하락), 유제품은 119.7(1.4% 상승)이었고 육류는 124.8로 거의 변화가 없었다. 브렌트유는 미국 원유 재고가 4주 연속 늘었다는 발표 뒤 12월 4일 거래에서 0.6% 내린 92.41달러를 기록했으며(전날 2.5% 하락 마감), kardis 지표 기준 원/달러 환율은 12월 4일 1,319.9원, 미국 실효 기준금리는 12월 3일 3.89%다.",
+   "date": "2026-12-04",
+   "channels": [
+    "협력국 재정·환율"
+   ],
+   "countries": [],
+   "why": "식량·영양·농업 사업의 현물 조달 단가와 연료비·운송비 가정, 원화로 편성한 사업비의 환율 가정을 최신 수치와 대조합니다.",
+   "sources": [
+    {
+     "name": "FAO",
+     "url": "https://www.fao.org/worldfoodsituation/FoodPricesIndex"
+    },
+    {
+     "name": "다우존스(Morningstar)",
+     "url": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "cat": "보건",
+   "title": "WHO, 콩고민주공화국 에볼라(분디부교) 확진 12,550명·사망 6,209명 집계…WHO 물자 수송 운전사 2명 공격으로 사망",
+   "summary": "WHO는 12월 4일 질병발생소식에서 12월 2일 기준 콩고민주공화국 확진 12,550명, 확진 사망 6,209명(치명률 49.5%)으로 8개 주 69개 보건구역에서 발생했고 11월 20일 이후 937명이 새로 확진됐다고 밝혔다. WHO는 11월 18일 국제공중보건비상사태(PHEIC) 유지를 결정하고 11월 25일 임시 권고를 갱신했으며, 케냐·나이지리아는 확진자가 있으나 지역사회 전파가 없는 국가로 분류했다. UN News는 12월 6일 WHO 물자를 수송하던 운전사 2명이 무장단체의 야간 공격으로 숨졌고, 최근 교전으로 북키부에서 7만 4천 명, 이투리에서 4만 명이 피난했다고 전했다.",
+   "date": "2026-12-04",
+   "channels": [
+    "현장 안전",
+    "국제 규범·의제"
+   ],
+   "countries": [
+    "KEN"
+   ],
+   "why": "케냐 등 동아프리카 사업에서 11월 25일 갱신된 WHO 임시 권고가 출장·현장 인력 보건 수칙과 감염병 발생 시 일정 조정 절차에 반영됐는지 점검합니다.",
+   "sources": [
+    {
+     "name": "WHO(DON632)",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168941"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "cat": "기후·재난",
+   "title": "WMO, 기록적 엘니뇨 2027년 3월까지 지속 거의 확실…12~2월 적도 태평양 해수면 온도 평년보다 3.6℃ 높을 것으로 예측",
+   "summary": "세계기상기구(WMO)는 11월 30일 발표(12월 3일 갱신)에서 2027년 3월까지 엘니뇨가 이어질 가능성을 거의 100%, 2~4월 90%, 3~5월 80%로 제시하고, 중·동부 적도 태평양 해수면 온도가 12~2월 평균 평년보다 3.6℃ 높은 기록적 수준일 것으로 예측했다. 페루 해양현상연구위원회(Enfen)는 12월 1일 연안 엘니뇨가 2027년 2월까지 이례적 강도, 5월까지 강한 강도를 유지하고 7월까지 이어질 것으로 발표했다. 에콰도르에서는 IOM 집계로 8월 적색경보 이후 14만 4천 명 넘게 피해를 입었고, 국가비상기관은 주말 폭우로 1명 사망·3명 실종을 발표했다.",
+   "date": "2026-12-03",
+   "channels": [
+    "현장 안전"
+   ],
+   "countries": [
+    "PER"
+   ],
+   "why": "중남미 해안·고지대와 가뭄 취약 지역 사업에서 우기·가뭄 기간의 현장 일정, 비상대응 계획, 기초선·모니터링 조사 시기를 점검합니다.",
+   "sources": [
+    {
+     "name": "WMO",
+     "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+    },
+    {
+     "name": "안디나(페루 국영통신)",
+     "url": "https://andina.pe/ingles/noticia-peru-enfen-confirms-coastal-nino-to-maintain-extraordinary-intensity-through-february-1102071.aspx"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "crises": [
+  {
+   "type": "분쟁",
+   "name": "에티오피아 북부 교전",
+   "where": "에티오피아 북부(티그라이·암하라·아파르)",
+   "countries": [
+    "ETH"
+   ],
+   "status": "11월 24~26일 바드메 남쪽 고마할로 일대에서 연방군(ENDF)과 티그라이방위군(TDF) 교전, ACLED 등은 11월 27일까지 연방군이 고마할로를 장악했다고 보고(이후 교전 지속 보도). 11월 29일 바히르다르 공항 연방군 기지 드론 공격 보도, 같은 날 이로브 지역 다우한 드론 공격은 피해 주장이 엇갈림. 12월 1일 ACLED는 이로브 드론 공격을 보고. 상당수 보도는 확인되지 않음.",
+   "asof": "2026-12-01",
+   "source": "Critical Threats Project(ACLED 등 인용)",
+   "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026"
+  },
+  {
+   "type": "감염병",
+   "name": "에볼라(분디부교 바이러스) 유행",
+   "where": "콩고민주공화국(케냐·나이지리아 유입 확진)",
+   "countries": [
+    "KEN"
+   ],
+   "status": "콩고민주공화국 확진 12,550명·확진 사망 6,209명(12월 2일 기준), 8개 주 69개 보건구역. WHO는 11월 18일 국제공중보건비상사태 유지 결정, 위험도는 콩고민주공화국 '매우 높음', 케냐·나이지리아 등 지역사회 전파 없는 확진국 '높음'. UN News는 12월 6일 WHO 물자 수송 운전사 2명이 무장단체의 야간 공격으로 사망했다고 보도.",
+   "asof": "2026-12-06",
+   "source": "WHO, UN News",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+  },
+  {
+   "type": "분쟁",
+   "name": "수단 분쟁",
+   "where": "수단",
+   "countries": [],
+   "status": "FAO·WFP는 북다르푸르·남코르도판 13개 지역에 2027년 1월까지 기근 위험이 있다고 발표(11월 27일). IOM은 지난 1년간 코르도판에서 38만 3천 명 넘게, 11월에만 1만 5천 명이 피난했다고 집계.",
+   "asof": "2026-11-27",
+   "source": "UN News(FAO·WFP·IOM)",
+   "url": "https://news.un.org/en/story/2026/11/1168893"
+  },
+  {
+   "type": "분쟁",
+   "name": "예멘 분쟁·걸프 긴장",
+   "where": "예멘, 사우디아라비아, 걸프 해역",
+   "countries": [],
+   "status": "유엔 집계로 8월 교전 격화 이후 예멘에서 36만 4천 명이 피난(11월 25일). 12월 4일 다우존스 보도에 따르면 중동 지역 원유 흐름(대체 경로 포함)은 분쟁 이전의 81%, 호르무즈 해협 통과량은 53% 수준.",
+   "asof": "2026-12-04",
+   "source": "UN News, 다우존스(Morningstar)",
+   "url": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+  },
+  {
+   "type": "재난",
+   "name": "가뭄",
+   "where": "볼리비아",
+   "countries": [
+    "BOL"
+   ],
+   "status": "정부가 국가 비상사태를 선포했으며, 공식 집계로 가축 7만 5천 마리 이상 폐사, 11만 4천 가구 이상 피해(UN News, 11월 9일).",
+   "asof": "2026-11-09",
+   "source": "UN News",
+   "url": "https://news.un.org/en/story/2026/11/1168763"
+  },
+  {
+   "type": "재난",
+   "name": "부테코시 강 홍수",
+   "where": "네팔",
+   "countries": [
+    "NPL"
+   ],
+   "status": "재난위험경감관리 집행위원회(위원장 내무장관)는 11월 26일 라수와~부테코시 홍수 실종자 3,915명(내국인 3,292명, 외국인 623명)을 사망으로 선언하도록 권고. 바그마티주는 복구 재원 60억 루피 마련을 위해 미착수 자본예산을 부문별 15~20% 줄일 계획. 재무부는 12월 1일 완파 주택에 최대 80만 루피 재건 보조금을 발표.",
+   "asof": "2026-12-01",
+   "source": "Nepal News, 카트만두포스트",
+   "url": "https://english.nepalnews.com/s/main-left/nepal-news-evening-briefing-thursday-november-26-2026/"
+  },
+  {
+   "type": "재난",
+   "name": "엘니뇨 관련 홍수",
+   "where": "에콰도르 해안",
+   "countries": [],
+   "status": "IOM 집계로 8월 적색경보 이후 14만 4천 명 넘게 피해. Al Jazeera 보도로 주택 3만 8천 채 넘게 피해. 당국 집계로 8월 이후 홍수 사망 최소 34명(11월 말 기준). 12월 5일 국가비상기관은 폭우로 1명 사망·3명 실종 발표.",
+   "asof": "2026-12-05",
+   "source": "Al Jazeera(IOM·에콰도르 당국 인용)",
+   "url": "https://aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+  },
+  {
+   "type": "분쟁",
+   "name": "파키스탄·아프가니스탄 국경 교전",
+   "where": "파키스탄·아프가니스탄 국경 지역",
+   "countries": [
+    "PAK"
+   ],
+   "status": "파키스탄 매체는 11월 2일 남와지리스탄 국경에서 아프가니스탄 측 초소에서 사격이 있었고 파키스탄군이 응사했다고 보도. 남와지리스탄 당국은 파키스탄 측 사상자는 없다고 밝힘. 아프가니스탄 측 입장과 피해는 확인되지 않음. 이번 주 새 공식 발표는 확인하지 못함.",
+   "asof": "2026-11-02",
+   "source": "Daily Pakistan",
+   "url": "https://en.dailypakistan.com.pk/02-Nov-2026/pakistan-again-hits-afghan-taliban-border-posts-amid-unprovoked-cross-border-firing"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-09",
+   "title": "미국 연방공개시장위원회(FOMC) 금리 결정(12월 8~9일)",
+   "kind": "발표",
+   "countries": [],
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "G20 정상회의(미국 플로리다 도럴, 12월 14~15일)",
+   "kind": "회의",
+   "countries": [],
+   "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "FAO 식량가격지수 12월 수치 발표",
+   "kind": "발표",
+   "countries": [],
+   "url": "https://www.fao.org/worldfoodsituation/FoodPricesIndex"
+  }
+ ]
+}

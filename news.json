@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "ETH",
+      "date": "2026-12-11",
+      "cat": "경제",
+      "title": "에티오피아, 중국과 2.6억 위안 무이자 차관 면제·COP32 지원 협정 서명",
+      "summary": "에티오피아 재무부에 따르면 12월 11일 아디스아바바에서 중국이 2011~2013년 체결한 무이자 정부 차관 4건(2.62억 위안, 약 3,900만 달러)을 면제하는 협정에 서명했다. 2027년 COP32 개최 준비를 위한 현물 지원 협정도 함께 체결했다.",
+      "source": "에티오피아 재무부",
+      "url": "https://www.mofed.gov.et/blog/ethiopia-and-china-sign-usd-39-million-debt-waiver-and-cop32-support-agreements/",
+      "why": "COP32 준비 관련 협력 수요와 국제 지원 조정 체계 변화가 사업 협의에 영향을 주는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "ETH",
+      "date": "2026-12-11",
+      "cat": "경제",
+      "title": "에티오피아 10억 달러 유로본드 교환 투표 마감…12월 18일 결제 목표, 피치는 '제한적 부도' 유지",
+      "summary": "에티오피아 재무부는 연체 중인 유로본드를 원금 12% 삭감한 8.8억 달러 신규채(2029년 만기, 쿠폰 6.15%)로 교환하는 제안을 냈고, 투표는 12월 11일 마감됐다. 집단행동조항에 따라 원금 75% 이상 동의가 필요하며 결과는 아직 보도되지 않았다. 피치는 12월 9일 'RD' 등급을 유지했다.",
+      "source": "Capital Ethiopia",
+      "url": "https://capitalethiopia.com/2026/12/11/ethiopia-awaits-crucial-eurobond-restructuring-vote-as-fitch-affirms-default-rating/",
+      "why": "채무 재조정 완료 여부가 재정·환율 여건과 정부 부담금 집행에 미치는 영향을 점검할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "SEN",
       "date": "2026-12-11",
@@ -44,6 +66,28 @@
       "source": "The Star(Vientiane Times 인용)",
       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/lao-govt-pushes-for-resolution-of-laos-vietnam-project-issues",
       "why": "라오스 내 대형 인프라·투자 사업과 연계된 협력사업은 일정·인허가 변동 가능성을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "PHL",
+      "date": "2026-12-09",
+      "cat": "경제",
+      "title": "일본 JICA, 필리핀에 1,000억 엔 긴급지원 차관 계약…경제 회복력·보편적 의료 개혁 지원",
+      "summary": "JICA는 12월 9일 마닐라에서 필리핀 정부와 엔차관 계약 2건을 체결했다. 경제 회복력·빈곤 완화를 위한 긴급지원 차관 700억 엔과 보편적 의료보장(UHC) 개혁 3차 긴급지원 차관 300억 엔이다. 중동 정세 영향 완화를 목적으로 내세웠다.",
+      "source": "JICA",
+      "url": "https://www.jica.go.jp/english/information/press/2026/20261209_11.html",
+      "why": "필리핀 재정 지원 흐름과 보건 개혁 사업이 한국 ODA 보건 사업과 겹치는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "GHA",
+      "date": "2026-12-09",
+      "cat": "정치",
+      "title": "가나 의회, 2027년 국방예산 약 100.8억 세디 승인…도로·고속도로 부처는 84.8억 세디",
+      "summary": "가나 의회는 12월 9일 국방부 2027년 예산 100.8억 세디를 음성 표결로 승인했다. 전날에는 도로·고속도로부처 84.8억 세디를 승인했다. 크리스마스 휴회 전 부처별 배정을 처리하기 위한 연장 회기의 일부이며, 예산 총지출 규모는 약 3,750억 세디다.",
+      "source": "ModernGhana",
+      "url": "https://www.modernghana.com/news/1552377/parliament-approves-gh1008bn-defence-budget-as.amp",
+      "why": "2027년 부처별 예산 확정 일정에 맞춰 협력 사업의 상대국 부담금과 집행 시기를 확인할 필요가 있다.",
       "verified": true
     },
     {
@@ -113,6 +157,17 @@
       "verified": true
     },
     {
+      "iso3": "PHL",
+      "date": "2026-12-07",
+      "cat": "경제",
+      "title": "필리핀 경제기획부 장관 \"내년 성장 회복 가능\"…올해 목표 3.5~4.5% 달성엔 4분기 6.3% 필요",
+      "summary": "발리사칸 경제기획부 장관은 3분기 성장률이 2.1%로 5분기 연속 둔화했다고 밝혔다. 올해 목표(3.5~4.5%) 하한을 맞추려면 4분기에 6.3% 성장해야 하며, 정부는 인프라 사업 지출을 우선하겠다고 했다.",
+      "source": "로이터(Interaksyon 전재)",
+      "url": "https://interaksyon.philstar.com/politics-issues/2026/12/07/323043/philippine-economy-can-regain-momentum-next-year-depdev-chief-says/",
+      "why": "인프라 우선 지출 기조에 따라 사업 예산 배정과 집행 일정에 변동이 없는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
       "iso3": "PER",
       "date": "2026-12-07",
       "cat": "재난",
@@ -154,6 +209,17 @@
       "source": "TAFS(우즈베키스탄 통신)·국가통계위원회",
       "url": "https://tafs.uz/en/2026/12/06/inflation-in-uzbekistan-in-november-2026-was-1-2-for-the-month-with-the-annual-figure-falling-to-7",
       "why": "사업비 물가 가정과 현지 운영비(연료·공공요금) 항목을 12월 예산에서 다시 점검할 필요가 있음.",
+      "verified": true
+    },
+    {
+      "iso3": "KGZ",
+      "date": "2026-12-04",
+      "cat": "정치",
+      "title": "키르기스스탄 선관위, 대선 국제 참관단 100명 1차 인가…23개국·19개 기구",
+      "summary": "중앙선관위는 2027년 1월 27일 대선을 앞두고 CIS 선거참관단, 각국 선관위, 외교공관, EU 대표부 등에서 온 국제 참관인 100명을 1차로 인가했다. 인가 절차는 계속 진행된다.",
+      "source": "24.kg",
+      "url": "https://24.kg/en/article/representatives-from-23-countries-to-observe-kyrgyzstans-presidential-election",
+      "why": "1월 27일 선거 전후의 현장 방문·행사 일정과 정부 협의 가능 시기를 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -2755,13 +2821,13 @@
   ],
   "checked": {
     "NPL": "2026-12-14",
-    "GHA": "2026-12-13",
+    "GHA": "2026-12-15",
     "EGY": "2026-12-13",
     "KHM": "2026-12-10",
     "AZE": "2026-12-10",
     "PAK": "2026-12-11",
-    "LAO": "2026-12-13",
-    "KGZ": "2026-12-12",
+    "LAO": "2026-12-15",
+    "KGZ": "2026-12-15",
     "MNG": "2026-12-09",
     "RWA": "2026-12-09",
     "BGD": "2026-12-10",
@@ -2770,8 +2836,8 @@
     "SEN": "2026-12-14",
     "UZB": "2026-12-14",
     "PER": "2026-12-14",
-    "PHL": "2026-12-13",
-    "ETH": "2026-12-13",
+    "PHL": "2026-12-15",
+    "ETH": "2026-12-15",
     "IDN": "2026-12-09",
     "BOL": "2026-12-13",
     "TZA": "2026-12-10",

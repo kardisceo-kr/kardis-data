@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "EGY",
+      "date": "2026-12-11",
+      "cat": "경제",
+      "title": "IMF 이사회, 이집트 확대금융 최종 점검 승인…약 23억 달러 인출로 프로그램 마무리",
+      "summary": "IMF가 이집트의 확대금융(EFF) 마지막 점검과 회복력·지속가능성 제도(RSF) 점검을 승인해 약 23억 달러(EFF 15억, RSF 8억)를 지급한다. 두 제도 누적 지원액은 약 95억 달러가 된다. IMF는 국영기업 경쟁 중립, 연료가격 자동조정, 국영 석유회사 정상화 계획 이행 등을 남은 과제로 꼽았다.",
+      "source": "The National / Enterprise",
+      "url": "https://www.thenationalnews.com/business/2026/12/12/egypt-unlocks-another-23-billion-imf-loan-after-restoring-economic-stability/",
+      "why": "프로그램 종료 이후 재정·구조개혁 기조와 국영기업 관련 조달·협력 환경이 바뀌는지 점검할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "ETH",
       "date": "2026-12-11",
@@ -33,6 +44,28 @@
       "source": "Afrik.com",
       "url": "https://www.afrik.com/senegal-sans-budget-2027-le-programme-du-fmi-suspendu-au-bras-de-fer-faye-sonko",
       "why": "정부 재정 집행과 기업 대금 지급 지연 가능성을 감안해 현지 사업비 수령·집행 일정을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "EGY",
+      "date": "2026-12-10",
+      "cat": "경제",
+      "title": "이집트 11월 도시 물가 14.3%로 급등…12월 10일 연료가격 약 10% 인상",
+      "summary": "중앙통계청(CAPMAS) 집계 11월 도시 연간 물가가 10월 12.7%에서 14.3%로 올랐고 전월 대비 상승률은 1.7%였다. 식품 물가 상승이 컸고 중앙은행 근원 물가도 14.3%였다. 정부는 12월 10일 휘발유·경유 등 연료가격을 올렸으며 일부 은행은 12월 물가를 약 15%로 전망한다.",
+      "source": "Enterprise (CAPMAS 인용)",
+      "url": "https://enterpriseam.com/egypt/2026/12/13/inflation-roars-back-to-14-3-in-november-before-fuel-hikes-even-hit/",
+      "why": "현지 비용·인건비·운송비 가정을 12월 이후 물가 기준으로 다시 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "RWA",
+      "date": "2026-12-10",
+      "cat": "경제",
+      "title": "르완다 11월 도시 물가 21.5%로 상승…식품 35%, 전국 물가 31.7%",
+      "summary": "르완다 통계청(NISR)은 11월 도시 소비자물가가 전년 대비 21.5%, 전월 대비 1.9% 올랐다고 발표했다. 식품·비알코올 음료는 전년 대비 35.0%, 에너지는 34.7% 올랐고 전국 물가는 31.7%, 농촌은 38.7%였다.",
+      "source": "르완다 통계청(NISR)",
+      "url": "https://statistics.gov.rw/sites/default/files/documents/2026-12/NOVEMBER%202026%20CPI%20Report%20English.pdf",
+      "why": "농촌 지역 사업은 도시보다 물가 상승이 커 현지 비용·수혜자 부담 가정을 지역별로 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -121,6 +154,17 @@
       "source": "Trend News Agency",
       "url": "https://trend.az/casia/uzbekistan/4255471.html",
       "why": "2027년 예산 확정 후 사업 상대기관의 예산 배정과 한국 협력사업 대응자금 반영 여부를 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "MNG",
+      "date": "2026-12-08",
+      "cat": "경제",
+      "title": "몽골 11월 물가 연 14.0%로 가속…2022년 11월 이후 최고, 식품 19.7%",
+      "summary": "몽골 국가통계위원회(NSO) 집계 11월 소비자물가가 전년 대비 14.0%, 전월 대비 1.1% 올랐다. 식품 19.7%, 서비스 11.4% 상승했으며 서부 지역 식품 가격은 25.0% 올랐다. 식품·음료와 교통이 상승 기여도의 상위를 차지했다.",
+      "source": "ikon.mn (몽골 NSO 인용)",
+      "url": "https://ikon.mn/n/3s7d",
+      "why": "단가·인건비 계약과 현지 비용 가정을 물가 14% 수준에 맞춰 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -231,6 +275,17 @@
       "source": "Daily Tribune(필리핀통계청 발표 보도)",
       "url": "https://tribune.net.ph/2026/12/04/november-inflation-slows-to-74-remains-elevated",
       "why": "고물가·금리 인상기에 현지 조달 단가와 환율 가정이 사업 예산에 반영돼 있는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "BOL",
+      "date": "2026-12-03",
+      "cat": "경제",
+      "title": "볼리비아 11월 물가 월 1.10%, 12개월 7.83%…10월보다 상승",
+      "summary": "볼리비아 국가통계청(INE)은 11월 소비자물가가 전월 대비 1.10% 올라 올해 누계 7.20%, 12개월 7.83%라고 발표했다. 닭고기·빵·양파·감자 가격 상승이 컸다.",
+      "source": "Correo del Sur (INE 발표)",
+      "url": "https://correodelsur.com/economia/20261203/bolivia-registro-una-inflacion-de-1-10-en-noviembre-y-el-acumulado-alcanzo-el-7-20.html",
+      "why": "식품 가격과 연료 보조금 개편이 겹치는 시기라 현지 비용 가정을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -2822,14 +2877,14 @@
   "checked": {
     "NPL": "2026-12-14",
     "GHA": "2026-12-15",
-    "EGY": "2026-12-13",
+    "EGY": "2026-12-16",
     "KHM": "2026-12-10",
     "AZE": "2026-12-10",
     "PAK": "2026-12-11",
     "LAO": "2026-12-15",
     "KGZ": "2026-12-15",
-    "MNG": "2026-12-09",
-    "RWA": "2026-12-09",
+    "MNG": "2026-12-16",
+    "RWA": "2026-12-16",
     "BGD": "2026-12-10",
     "UGA": "2026-12-10",
     "VNM": "2026-12-14",
@@ -2838,8 +2893,8 @@
     "PER": "2026-12-14",
     "PHL": "2026-12-15",
     "ETH": "2026-12-15",
-    "IDN": "2026-12-09",
-    "BOL": "2026-12-13",
+    "IDN": "2026-12-16",
+    "BOL": "2026-12-16",
     "TZA": "2026-12-10",
     "LKA": "2026-12-11",
     "KEN": "2026-12-11",

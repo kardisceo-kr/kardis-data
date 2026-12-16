@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "BGD",
+      "date": "2026-12-13",
+      "cat": "경제",
+      "title": "방글라데시 12월 1~9일 해외송금 9.8억 달러…전년 동기 대비 15% 감소",
+      "summary": "방글라데시 12월 1~9일 해외송금은 9.83억 달러로 전년 같은 기간(11.6억 달러)보다 15% 이상 줄었다. 2026/27 회계연도 누적(7월~12월 9일)은 153.9억 달러로 전년 대비 약 8% 늘었다. 은행 간 달러 환율은 약 125타카 선으로 일주일 전보다 소폭 절상됐다.",
+      "source": "The Financial Express",
+      "url": "https://thefinancialexpress.com.bd/bangladesh/remittance-inflows-slide-despite-takas-recovery-against-dollar",
+      "why": "타카 환율과 송금 흐름에 따라 현지 비용 예산과 환전 시점을 점검할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "EGY",
       "date": "2026-12-11",
@@ -99,6 +110,17 @@
       "source": "The Star(Vientiane Times 인용)",
       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/lao-govt-pushes-for-resolution-of-laos-vietnam-project-issues",
       "why": "라오스 내 대형 인프라·투자 사업과 연계된 협력사업은 일정·인허가 변동 가능성을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "AZE",
+      "date": "2026-12-10",
+      "cat": "경제",
+      "title": "아제르바이잔 1~11월 국가예산 수입 365억 마나트…지출 321억 마나트로 수입 우위",
+      "summary": "재무부 발표에 따르면 1~11월 국가예산 수입은 365.35억 마나트(약 215억 달러)로 전년 대비 2.6% 늘었다. 지출은 321.75억 마나트로 2.4% 늘었다. 통합예산 수입은 455.92억 마나트, 지출은 378.35억 마나트다.",
+      "source": "Trend.Az(재무부 발표 인용)",
+      "url": "https://www.trend.az/azerbaijan/4255880.html",
+      "why": "재정 여력이 유지되는 상황에서 공공 부문 파트너의 공동재원 분담 계획을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -2861,32 +2883,21 @@
       "url": "https://databoks.katadata.co.id/en/monetary/statistics/6ab3b65f1366d/bi-holds-benchmark-interest-rate-at-575-in-september-2026",
       "why": "현지통화 기준 예산과 달러 기준 약정액의 환율 가정을 점검할 필요가 있음.",
       "verified": true
-    },
-    {
-      "iso3": "MNG",
-      "date": "2026-09-17",
-      "cat": "경제",
-      "title": "몽골 중앙은행, 정책금리 12.5% 동결…재정지출 확대가 물가 변수",
-      "summary": "몽골은행은 9월 정책금리를 12.5%로 유지했다. 8월 물가상승률은 12.5%, 근원물가는 6.8%였다. 중앙은행은 연료·국제 식품가격과 정부 지출·임금 확대, 예산 수정을 물가의 상방 요인으로 꼽았다.",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/mongolia/interest-rate/news/584555",
-      "why": "물가 수준이 높아 현지 조달 단가와 인건비 가정을 최근 값으로 갱신했는지 점검할 필요가 있음.",
-      "verified": true
     }
   ],
   "checked": {
     "NPL": "2026-12-14",
     "GHA": "2026-12-15",
     "EGY": "2026-12-16",
-    "KHM": "2026-12-10",
-    "AZE": "2026-12-10",
+    "KHM": "2026-12-17",
+    "AZE": "2026-12-17",
     "PAK": "2026-12-11",
     "LAO": "2026-12-15",
     "KGZ": "2026-12-15",
     "MNG": "2026-12-16",
     "RWA": "2026-12-16",
-    "BGD": "2026-12-10",
-    "UGA": "2026-12-10",
+    "BGD": "2026-12-17",
+    "UGA": "2026-12-17",
     "VNM": "2026-12-14",
     "SEN": "2026-12-14",
     "UZB": "2026-12-14",
@@ -2895,7 +2906,7 @@
     "ETH": "2026-12-15",
     "IDN": "2026-12-16",
     "BOL": "2026-12-16",
-    "TZA": "2026-12-10",
+    "TZA": "2026-12-17",
     "LKA": "2026-12-11",
     "KEN": "2026-12-11",
     "TJK": "2026-12-11",

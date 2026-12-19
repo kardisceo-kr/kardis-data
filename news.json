@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "PHL",
+      "date": "2026-12-17",
+      "cat": "경제",
+      "title": "필리핀 중앙은행, 기준금리 5.75%로 5연속 인상…11월 물가 7.4%",
+      "summary": "필리핀 중앙은행은 12월 17일 기준금리를 0.25%p 올려 5.75%로 정했다. 이번 긴축 주기의 누적 인상폭은 1.5%p다. 11월 물가는 7.4%이고, 중앙은행은 2027년 평균 물가를 5.2%로 전망했다.",
+      "source": "Interaksyon(Philstar)",
+      "url": "https://interaksyon.philstar.com/politics-issues/2026/12/17/323649/bsp-raises-key-interest-rate-by-25-basis-points/",
+      "why": "물가·금리 상승이 현지 인건비와 조달 단가에 미치는 영향을 계약 단가 조정 조건과 함께 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "IDN",
+      "date": "2026-12-16",
+      "cat": "경제",
+      "title": "인도네시아 중앙은행, 기준금리 6.25%로 0.25%p 인상…루피아 안정 목적",
+      "summary": "인도네시아 중앙은행은 12월 15~16일 이사회에서 기준금리(BI-Rate)를 6.25%로 0.25%p 올렸다. 예금금리는 5.50%, 대출금리는 7.00%로 각각 올렸다. 중앙은행은 루피아 안정과 2027년 물가 목표(2.5±1%) 관리를 이유로 들었다.",
+      "source": "인도네시아 중앙은행(Bank Indonesia)",
+      "url": "https://www.bi.go.id/en/iru/highlight-news/Pages/BI-Rate-Raised-25-bps-to-6,25-Strengthening-Stability,-Supporting-Economic-Growth.aspx",
+      "why": "환율·금리 변동에 따른 현지 조달비와 사업비 예산, 환율 적용 기준을 점검할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "UZB",
       "date": "2026-12-16",
@@ -22,6 +44,17 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
       "why": "정부 예산 집행과 IMF 프로그램 승인 일정이 사업 예산 이관·대응자금 확보에 미치는 영향을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "ETH",
+      "date": "2026-12-14",
+      "cat": "경제",
+      "title": "에티오피아 유로본드 10억 달러 교환, 채권단 98.46% 찬성…원금 12% 감면",
+      "summary": "에티오피아 재무부는 12월 14일 10억 달러 유로본드 교환에 채권 보유자 98.46%가 찬성했다고 밝혔다. 기존 채권 1,000달러는 880달러의 새 채권으로 바뀌고 이자율은 6.625%에서 6.15%로, 만기는 2029년 7월로 정해졌다. 결제는 12월 18일로 예정됐다.",
+      "source": "allAfrica",
+      "url": "https://allafrica.com/stories/202612160438.html",
+      "why": "대외 채무 재조정 완료가 외화 수급·국제기구 재원 흐름에 미치는 영향을 사업 재원 계획과 함께 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -55,6 +88,17 @@
       "source": "The Financial Express",
       "url": "https://thefinancialexpress.com.bd/bangladesh/remittance-inflows-slide-despite-takas-recovery-against-dollar",
       "why": "타카 환율과 송금 흐름에 따라 현지 비용 예산과 환전 시점을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "KGZ",
+      "date": "2026-12-12",
+      "cat": "정치",
+      "title": "키르기스스탄, 2027년 1월 27일 대선 앞두고 CIS에 선거 참관단 초청",
+      "summary": "키르기스스탄 카시말리예프 내각 의장 겸 대통령실장은 12월 12일 독립국가연합(CIS) 정부수반회의에서 회원국과 CIS 집행위에 선거 참관단 파견을 요청했다. 대통령선거는 2027년 1월 27일 치러진다.",
+      "source": "24.kg",
+      "url": "https://24.kg/en/article/kyrgyzstan-invites-cis-countries-to-observe-presidential-election",
+      "why": "선거 전후 기간의 현장 방문·행사 일정과 이동 안전 안내 체계를 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -242,6 +286,17 @@
       "source": "Trend News Agency",
       "url": "https://trend.az/casia/uzbekistan/4255471.html",
       "why": "2027년 예산 확정 후 사업 상대기관의 예산 배정과 한국 협력사업 대응자금 반영 여부를 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "IDN",
+      "date": "2026-12-08",
+      "cat": "경제",
+      "title": "인도네시아 정부, 구매력 지원책 발표…임금보조금·실업보험·주택 부가세 면제",
+      "summary": "인도네시아 내각사무국은 12월 14일 이후 임금보조금(BSU) 지급 등 구매력 지원책을 밝혔다. 월 230만 루피아 미만 근로자의 실업보험 급여를 6개월간 100% 지급하고, 2027년 인턴십 15만 명·직업훈련 30만 명을 계획했다. 2억 루피아 이하 주택은 부가세를 100% 면제한다.",
+      "source": "인도네시아 내각사무국(Setkab)",
+      "url": "https://setkab.go.id/en/govt-prepares-wage-subsidy-internship-and-housing-incentives-to-support-purchasing-power/",
+      "why": "2027년 정부 훈련·고용 사업과 중복되는 사업 구성은 없는지 협력 사업 계획과 비교 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -2953,13 +3008,13 @@
   ],
   "checked": {
     "NPL": "2026-12-19",
-    "GHA": "2026-12-15",
+    "GHA": "2026-12-20",
     "EGY": "2026-12-16",
     "KHM": "2026-12-17",
     "AZE": "2026-12-17",
     "PAK": "2026-12-18",
     "LAO": "2026-12-19",
-    "KGZ": "2026-12-15",
+    "KGZ": "2026-12-20",
     "MNG": "2026-12-16",
     "RWA": "2026-12-16",
     "BGD": "2026-12-17",
@@ -2968,10 +3023,10 @@
     "SEN": "2026-12-19",
     "UZB": "2026-12-19",
     "PER": "2026-12-19",
-    "PHL": "2026-12-15",
-    "ETH": "2026-12-15",
-    "IDN": "2026-12-16",
-    "BOL": "2026-12-16",
+    "PHL": "2026-12-20",
+    "ETH": "2026-12-20",
+    "IDN": "2026-12-20",
+    "BOL": "2026-12-20",
     "TZA": "2026-12-17",
     "LKA": "2026-12-18",
     "KEN": "2026-12-18",

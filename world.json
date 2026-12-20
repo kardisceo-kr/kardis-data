@@ -1,130 +1,134 @@
 {
- "updated": "2026-12-14",
- "period": "2026-12-07 ~ 2026-12-13",
- "lead": "OCHA 등은 12월 7일 2027년 인도적 지원 370억 달러를 요청했고, 미 연준은 12월 9일 기준금리를 4.00~4.25%로 0.25%포인트 올렸으며, 미 상원은 12월 11일 임시예산을 2027년 3월 19일까지 연장하는 법안을 통과시켜 12월 12일 서명됐고, ECDC는 콩고민주공화국 에볼라 확진을 12,956명(12월 8일까지)으로 집계했으며, NOAA는 12월 10일 엘니뇨 주의보를 유지했다.",
+ "updated": "2026-12-21",
+ "period": "2026-12-14 ~ 2026-12-20",
+ "lead": "12월 15일 마이애미 G20 정상회의에서 「도럴 선언」이 채택됐고(브라질 미서명), 유럽중앙은행은 12월 17일 정책금리를 0.25%포인트, 일본은행은 12월 18일 정책금리를 1.5% 수준으로 올렸으며, G7·EU·스웨덴은 12월 16일 에티오피아·수단 국경의 병력 증강 보도에 우려를 표명했고, ECDC는 콩고민주공화국 에볼라 확진을 13,392명(12월 15일까지)으로 집계했으며, 페루 우안카벨리카에서는 12월 16일 산사태로 최소 13명이 숨졌다.",
  "items": [
   {
+   "cat": "외교",
+   "title": "G20 정상회의서 「도럴 선언」 채택(브라질 미서명)…공동프레임워크 채무 처리 신속화 필요성 명시·에볼라 지원 약정 25억 달러 언급, 2027년 의장국은 영국",
+   "summary": "G20 정상들은 12월 15일 미국 마이애미 도럴에서 열린 정상회의에서 「도럴 선언」을 채택했다. 미국 백악관이 공개한 선언문에는 브라질·남아프리카공화국을 제외한 회원 19곳과 초청국 17개국이 이름을 올렸고, 중점협력국 가운데 인도네시아(회원국)와 이집트·케냐·아제르바이잔·우즈베키스탄·베트남(초청국)이 포함됐다. 선언은 G20 공동프레임워크에 따른 「더 빠르고 예측 가능한 채무 처리」의 필요성을 밝히고 25억 달러가 넘는 에볼라 지원 약정을 환영하며 약정 재원의 적기 집행을 강조했고, 각국의 에너지원 선택권을 명시했으며 기후변화를 직접 언급하지 않았다. 2027년 G20 의장국은 영국이다.",
+   "date": "2026-12-15",
+   "channels": [
+    "국제 규범·의제",
+    "공여 재원"
+   ],
+   "countries": [],
+   "why": "채무 재조정을 진행 중인 협력국 사업과 에볼라 대응 사업에서 G20 채무 처리 일정과 약정 재원의 집행 시점을 확인하고, 기후 관련 성과지표의 근거 문서에 G20 기후 문구가 인용돼 있는지 확인합니다.",
+   "sources": [
+    {
+     "name": "미국 백악관(도럴 선언 원문)",
+     "url": "https://whitehouse.gov/presidential-actions/2026/12/doral-declaration"
+    },
+    {
+     "name": "Latin Times",
+     "url": "https://www.latintimes.com/g20-issues-doral-declaration-without-brazil-dropping-climate-change-redefining-energy-trade-602867"
+    },
+    {
+     "name": "WRI",
+     "url": "https://www.wri.org/news/statement-g20-leaders-summit-concludes-uk-takes-next-presidency"
+    }
+   ],
+   "verified": true
+  },
+  {
    "cat": "경제",
-   "title": "미 연준, 기준금리 0.25%포인트 인상해 4.00~4.25%…IEA, 2027년 세계 석유 공급 전망 하루 130만 배럴 낮춰",
-   "summary": "미국 연방공개시장위원회(FOMC)는 12월 9일 연방기금금리 목표 범위를 0.25%포인트 올려 4.00~4.25%로 정했고(12대 0), 성명에서 물가가 여전히 높은 수준이라고 밝혔다. 국제에너지기구(IEA)는 12월 11일 석유시장보고서에서 2026년 세계 석유 수요가 하루 270만 배럴 줄고 2027년에는 220만 배럴 늘어 하루 1억 440만 배럴(2025년 수준보다 낮음)이 될 것으로 제시했고, 2027년 공급 전망은 130만 배럴 낮춘 하루 1억 690만 배럴로 고쳤으며, 11월 북해 Dated 브렌트 평균은 배럴당 95달러였다고 밝혔다. kardis 지표 기준 원/달러 환율은 12월 11일 1,325.5원, 미국 실효 기준금리는 12월 10일 4.14%다.",
-   "date": "2026-12-09",
+   "title": "유럽중앙은행 예치금리 0.25%포인트 올려 2.75%·일본은행 1.5% 수준으로 인상, 영란은행 4.00% 동결…브렌트유 12월 15일 배럴당 83.17달러로 4개월 최저",
+   "summary": "유럽중앙은행(ECB)은 12월 17일 3대 정책금리를 0.25%포인트씩 올려 예치금리 2.75%, 주요 재융자금리 2.90%, 한계대출금리 3.15%로 정했다(12월 23일 적용). 일본은행은 12월 18일 단기 정책금리를 1.5% 수준으로 올렸고(7대 2, 12월 21일 적용), 영란은행은 12월 17일 기준금리를 4.00%로 동결했다(5대 4). 브렌트유는 12월 15일 배럴당 83.17달러로 마감해 4개월 만의 최저 종가를 기록했다. kardis 지표 기준 원/달러 환율은 12월 18일 1,345.0원, 미국 실효 기준금리는 12월 17일 4.14%다.",
+   "date": "2026-12-17",
    "channels": [
     "협력국 재정·환율"
    ],
    "countries": [],
-   "why": "달러 표시 부채·차관이 있는 협력국 사업에서 환율·금리 가정, 연료·운송비 단가를 최신 수치와 대조합니다.",
+   "why": "유로·엔화 차관이나 공동재원이 걸린 협력국 사업에서 환율·금리 가정과 연료·운송비 단가를 최신 수치와 대조합니다.",
    "sources": [
     {
-     "name": "미국 연방준비제도",
-     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+     "name": "유럽중앙은행(스페인은행 게재)",
+     "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mp261217en.pdf"
     },
     {
-     "name": "IEA",
-     "url": "https://www.iea.org/reports/oil-market-report-december-2026?language=de"
+     "name": "일본은행",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+     "name": "Nation Thailand(Reuters 인용)",
+     "url": "https://www.nationthailand.com/news/world/40074689"
     }
    ],
    "verified": true
   },
   {
-   "cat": "외교",
-   "title": "OCHA 등 「세계인도지원개관 2027」 발표…41개국 1억 4,800만 명 지원에 370억 달러 요청",
-   "summary": "유엔 인도주의업무조정국(OCHA)과 파트너 기관은 12월 7일 「세계인도지원개관(GHO) 2027」을 발표하고, 2027년 41개국 1억 4,800만 명을 지원하기 위해 370억 달러를 요청했다. 이 가운데 가장 심각한 상황에 놓인 1억 800만 명을 위한 우선 소요는 280억 달러이고, 인도적 지원이 필요한 인구는 2억 3,400만 명으로 집계됐다. 2026년에는 약 9,500만 명이 지원을 받았으며, 톰 플레처 OCHA 사무차장은 지난 2년이 재원 삭감, 불안정, 인도적 접근 제한 등으로 채워졌다고 말했다.",
-   "date": "2026-12-07",
+   "cat": "분쟁",
+   "title": "에티오피아·수단 국경 병력 증강 보도에 G7·EU·스웨덴, 이집트 등 8개국 외교장관이 자제 촉구",
+   "summary": "수단 외교부는 12월 14일 신속지원군(RSF) 전투원이 가다리프주 맞은편 에티오피아 쪽에 모이고 있다고 밝히고 에티오피아가 RSF를 지원한다고 주장했으며, 에티오피아 총리 동아프리카 담당 보좌관 게타추 레다는 이를 부인했다. 이집트·쿠웨이트·오만·파키스탄·사우디아라비아·소말리아·카타르·튀르키예 외교장관은 12월 15일 공동성명으로 자제를 촉구했고, G7은 EU·스웨덴과 함께 12월 16일 국경 지대의 전투원·무기 증강 보도에 깊은 우려를 표하며 모든 당사자에게 최대한의 자제를 요청했다.",
+   "date": "2026-12-16",
    "channels": [
-    "공여 재원"
+    "현장 안전"
    ],
-   "countries": [],
-   "why": "인도적 지원과 개발 사업이 맞물린 지역 사업에서 2027년 UN 기관 협력 재원과 공동 대상 인구 가정이 달라졌는지 점검합니다.",
+   "countries": [
+    "ETH"
+   ],
+   "why": "에티오피아 서부·북부 국경 지역 사업에서 현장 출장 계획, 비상연락·철수 절차, 물자 수송 경로를 점검합니다.",
    "sources": [
     {
-     "name": "OCHA(ReliefWeb)",
-     "url": "https://reliefweb.int/report/world/global-humanitarian-overview-2027-7-december-2026"
+     "name": "ThePrint(Reuters)",
+     "url": "https://theprint.in/world/g7-nations-concerned-by-reported-military-build-up-along-sudan-ethiopia-border/3128753/"
     },
     {
-     "name": "AP(NY1)",
-     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/07/un-appeals-for-37-billion-to-tackle-humanitarian-crises-in-middle-east-sudan-and-ukraine"
-    },
-    {
-     "name": "AnewZ",
-     "url": "https://anewz.tv/world/world-news/27815/uns-37-billion-aid-appeal-leaves-millions-outside-plans/news"
-    }
-   ],
-   "verified": true
-  },
-  {
-   "cat": "정치",
-   "title": "미 의회, 2027회계연도 임시예산 2027년 3월 19일까지 연장…국무부·대외원조 세출법은 임시예산 적용",
-   "summary": "미국 상원은 12월 11일 임시예산안(CR)을 82대 14로 통과시켰고 대통령이 12월 12일 서명했다. 12개 세출법안 가운데 군사건설·보훈과 입법부 2개는 회계연도 말(9월 30일)까지 정식 예산이 확정됐고, 국무부·대외원조를 포함한 나머지 10개 분야는 2027년 3월 19일까지 임시예산으로 운영된다. 하원이 통과시킨 국무부·대외원조 세출법안은 순 473억 7천만 달러로 직전 확정액보다 5.4% 적고 행정부 요구액(355억 1천만 달러)보다 33.4% 많으며, 7월 29일 상원에 접수된 뒤 처리 기록은 없다(12월 7일 보도 기준).",
-   "date": "2026-12-11",
-   "channels": [
-    "공여 재원"
-   ],
-   "countries": [],
-   "why": "미국 정부·기관 재원이 들어간 공동사업과 다자기구 사업에서 2027년 3월까지의 신규 약정·집행 일정과 재원 확정 시점을 점검합니다.",
-   "sources": [
-    {
-     "name": "SpacePolicyOnline",
-     "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
-    },
-    {
-     "name": "Legis1",
-     "url": "https://legis1.com/news/state-department-budget-fight-heads-into-dec-11"
+     "name": "AllAfrica",
+     "url": "https://allafrica.com/stories/202612160058.html"
     }
    ],
    "verified": true
   },
   {
    "cat": "보건",
-   "title": "콩고민주공화국 에볼라 확진 1만 2,956명·사망 6,445명(12월 8일까지)…나이지리아 12월 7일 종식 선언, 케냐는 새 확진 없으면 12월 23일 42일 관찰기간 종료",
-   "summary": "유럽질병예방통제센터(ECDC)는 12월 9일 갱신 자료에서 12월 8일까지 콩고민주공화국의 분디부교 바이러스 에볼라 확진 12,956명, 사망 6,445명이 8개 주 69개 보건구역에서 발생했다고 집계했다(이투리 8,491명, 북키부 3,716명). 나이지리아 정부는 12월 7일 42일 동안 새 확진이 없어 에볼라 종식을 선언했다. 케냐는 누적 확진 9명(사망 2명)으로, 11월 11일 마지막 환자가 퇴원했으며, 케냐 보건부는 새 확진이 없으면 42일 관찰기간이 12월 23일 끝난다고 밝혔다.",
-   "date": "2026-12-09",
+   "title": "콩고민주공화국 에볼라 확진 1만 3,392명·사망 6,710명(12월 15일까지)…케냐는 새 확진 없으면 12월 23일 종식 선언 목표",
+   "summary": "유럽질병예방통제센터(ECDC)는 12월 17일 갱신 자료에서 12월 15일까지 콩고민주공화국의 분디부교 바이러스 에볼라 확진 13,392명, 사망 6,710명이 8개 주 69개 보건구역에서 발생했다고 집계했다(이투리 8,647명, 북키부 3,982명). 12월 10일 갱신 이후 확진 435명, 사망 264명이 늘었다. 케냐 보건부는 누적 확진 9명(사망 2명), 마지막 새 감염 10월 19일 기준으로 새 확진이 없으면 12월 23일 종식을 선언할 계획이라고 밝혔다.",
+   "date": "2026-12-17",
    "channels": [
     "현장 안전"
    ],
    "countries": [
-    "KEN"
+    "KEN",
+    "UGA"
    ],
-   "why": "케냐 등 동아프리카 사업에서 케냐 보건부의 종식 선언 여부를 확인한 뒤 출장·현장 활동 재개 기준과 현장 인력 보건 수칙을 점검합니다.",
+   "why": "케냐·우간다 등 동아프리카 사업에서 케냐 보건부의 종식 선언 여부를 확인하고 출장·현장 활동 기준과 현장 인력 보건 수칙을 점검합니다.",
    "sources": [
     {
      "name": "ECDC",
-     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
-    },
-    {
-     "name": "Africanews",
-     "url": "https://www.africanews.com/amp/2026/11/11/kenya-discharges-last-ebola-patient-begins-42-day-countdown-to-being-declared-ebola-free/"
+     "name": "The Standard(케냐)",
+     "url": "https://www.standardmedia.co.ke/health-science/article/2001564223/kenya-races-towards-december-23-ebola-free-declaration"
     }
    ],
    "verified": true
   },
   {
    "cat": "기후·재난",
-   "title": "NOAA, 강한~매우 강한 엘니뇨 2027년 1~3월까지 이어질 가능성 81% 이상…에콰도르 8월 말 이후 사망 56명, 페루 북부 3개 주 적색경보 유지",
-   "summary": "미국 해양대기청(NOAA) 기후예측센터는 12월 10일 엘니뇨 주의보를 유지하고, 강한~매우 강한 엘니뇨가 2027년 1~3월까지 이어질 가능성을 81% 이상으로 제시했으며 11월 니뇨3.4 지수는 평년보다 2.3℃ 높았다고 밝혔다. 에콰도르 국가위험관리사무국(SNGR)은 8월 29일~12월 10일 우기·엘니뇨 관련 사망 56명, 피해 인구 199,077명, 주택 피해 56,793채를 집계했다. 페루 기상청(Senamhi)의 툼베스·피우라·람바예케 극한 강우 적색경보는 12월 7일 기준 유지되고 있다.",
-   "date": "2026-12-10",
+   "title": "페루 우안카벨리카 산사태로 최소 13명 사망(12월 16일)…에콰도르 우기·엘니뇨 관련 사망 63명(12월 13일 집계)",
+   "summary": "페루 국가민방위청(INDECI)에 따르면 12월 16일 밤 우안카벨리카주 아센시온 지구에서 집중호우로 산사태가 일어나 최소 13명이 숨지고 10명이 다쳤으며 4명이 실종됐고, 주택 23채가 무너지고 54채가 피해를 입었다. 에콰도르 국가위험관리사무국(SNGR)은 8월 29일~12월 13일 사망 63명, 피해·이재 인구 234,838명, 주택 피해 63,619채·파손 281채를 집계했다. NOAA는 12월 10일 강한~매우 강한 엘니뇨가 2027년 1~3월까지 이어질 가능성을 81% 이상으로 제시했다.",
+   "date": "2026-12-16",
    "channels": [
     "현장 안전"
    ],
    "countries": [
     "PER"
    ],
-   "why": "페루 북부 해안 등 중남미 사업에서 2027년 1~3월 현장 일정, 비상대응 계획, 기초선·모니터링 조사 시기를 점검합니다.",
+   "why": "페루 고지대·북부 해안 사업에서 우기 중 현장 일정, 산사태 위험 구간 이동 계획, 비상대응 절차를 점검합니다.",
    "sources": [
+    {
+     "name": "PAHO(INDECI 인용)",
+     "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026"
+    },
+    {
+     "name": "Diario Extra(SNGR 인용)",
+     "url": "https://www.extra.ec/noticia/ecuador/nino-deja-63-fallecidos-234-000-afectados-ecuador-170760.html"
+    },
     {
      "name": "NOAA 기후예측센터",
      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml?unit=m"
-    },
-    {
-     "name": "Teleamazonas(SNGR 인용)",
-     "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/lluvias-ecuador-56-muertos-199077-impactados-gestion-riesgos-135550/"
-    },
-    {
-     "name": "El Búho(Senamhi 인용)",
-     "url": "https://elbuho.pe/2026/12/el-nino-alerta-roja-para-tumbes-piura-y-lambayeque-por-lluvias-de-intensidad-extrema-y-naranja-para-la-libertad/"
     }
    ],
    "verified": true
@@ -138,10 +142,10 @@
    "countries": [
     "ETH"
    ],
-   "status": "12월 3일 티그라이방위군(TDF)이 이로브 지역 아심바 인근 연방군(ENDF) 진지를 공격했다는 보도, 12월 5일 다우한 일대 교전과 공격으로 민간인 사상 보도(수치 없음), 12월 3~7일 다우한 주변 연방군 포격·드론 공격 보도. ACLED는 12월 7일 아심바~아디그라트 사이 교전을 보고. 인도적 상황 추적가 Yirga Alemu는 이로브 교전으로 주민 수천 명이 피난했다고 언급. CTP는 TDF의 에리트레아 경유 진입·에리트레아군 참여 보도를 확인하지 못했다고 밝힘.",
-   "asof": "2026-12-08",
-   "source": "Critical Threats Project(ACLED 등 인용)",
-   "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-8-2026"
+   "status": "12월 9~11일 암하라 메르사(A2 도로) 일대, 12월 11~13일 서아르마치호 지구에서 연방군(ENDF)과 암하라 파노 국민운동(AFNM) 교전 보도. 12월 12일 티그라이 인다 미카엘에서 티그라이방위군(TDF)과 연방군 교전 보도, 같은 날 기라나 보건소 드론 공격 보도(사상자 수 미확인). 사상자 주장은 양측 계열 계정에서 나왔으며 독립적으로 확인되지 않음. 에티오피아·수단 국경 병력 증강 보도에 대해 이집트 등 8개국 외교장관 공동성명(12월 15일)과 G7·EU·스웨덴 성명(12월 16일)이 자제 촉구.",
+   "asof": "2026-12-16",
+   "source": "Critical Threats Project(ACLED 등 인용), AllAfrica, Reuters",
+   "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026"
   },
   {
    "type": "감염병",
@@ -151,30 +155,30 @@
     "KEN",
     "UGA"
    ],
-   "status": "콩고민주공화국 확진 12,956명·사망 6,445명(12월 8일까지), 8개 주 69개 보건구역. WHO는 11월 18일 국제공중보건비상사태 유지 결정. 나이지리아 12월 7일 종식 선언, 우간다는 8월 27일 종식 선언(확진 20명), 케냐(확진 9명·사망 2명)는 새 확진이 없으면 42일 관찰기간이 12월 23일 끝남(케냐 보건부).",
-   "asof": "2026-12-09",
+   "status": "콩고민주공화국 확진 13,392명·사망 6,710명(12월 15일까지), 8개 주 69개 보건구역. UKHSA는 WHO 국제공중보건비상사태가 유지되고 있다고 기록(12월 13일 주간). 나이지리아 12월 7일 종식 선언, 우간다 8월 27일 종식 선언(확진 20명). 케냐(확진 9명·사망 2명)는 새 확진이 없으면 12월 23일 종식 선언 목표(케냐 보건부).",
+   "asof": "2026-12-16",
    "source": "ECDC, UKHSA",
-   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
   },
   {
    "type": "분쟁",
    "name": "수단 분쟁",
-   "where": "수단",
+   "where": "수단(코르도판, 동부 국경)",
    "countries": [],
-   "status": "IOM은 12월 6일 하루 동안 북·서·남코르도판에서 최소 1,830명이 피난했고, 2025년 10월 25일~2026년 10월 25일 코르도판 3개 주에서 약 382,252명이 피난했다고 집계. GHO 2027은 수단 국내 33억 달러, 수단 난민 16억 달러를 요청(12월 7일).",
-   "asof": "2026-12-07",
-   "source": "IOM(Tasnim 인용), AnewZ",
-   "url": "https://www.tasnimnews.ir/en/news/2026/12/08/3767974/1-830-displaced-from-sudan-s-kordofan-states-in-1-day-un-migration-agency/amp"
+   "status": "북코르도판 움라와바에 12월 11일까지 1주일 동안 약 1,100가구(약 7,000명)가 새로 도착했고, 엘오베이드 7개 캠프의 피난민은 29,700가구를 넘음. 수단 외교부는 12월 14일 가다리프주 맞은편 에티오피아 쪽 RSF 집결을 주장했고 에티오피아는 부인. G7·EU·스웨덴(12월 16일)과 8개국 외교장관(12월 15일)이 자제 촉구. GHO 2027은 수단 국내 33억 달러, 수단 난민 16억 달러를 요청(12월 7일).",
+   "asof": "2026-12-16",
+   "source": "Sudan Tribune, Reuters(ThePrint), AllAfrica, OCHA GHO 2027",
+   "url": "https://sudantribune.com/article/322258"
   },
   {
    "type": "분쟁",
    "name": "예멘 분쟁·걸프 해역 석유 수송 차질",
    "where": "예멘, 걸프 해역",
    "countries": [],
-   "status": "유엔 집계로 8월 교전 격화 이후 예멘에서 36만 4천 명이 피난(11월 25일). IEA는 11월 걸프 지역 석유 수출이 하루 1,780만 배럴로 IEA가 밝힌 전쟁 이전 수준보다 28% 낮고, 호르무즈 해협 통과량은 하루 1,180만 배럴로 거의 변동이 없었다고 발표(12월 11일). GHO 2027은 예멘에 24억 달러를 요청.",
-   "asof": "2026-12-11",
-   "source": "IEA, UN News",
-   "url": "https://www.iea.org/reports/oil-market-report-december-2026?language=de"
+   "status": "유엔 이주기구는 예멘 서부 교전 격화로 40만 명 이상이 피난했고 11월 한 달에만 7만 7천 명 이상이 피난했다고 밝힘(12월 18일 보도). 예멘 보건비상운영센터는 12월 초 기준 사망 2,460명, 부상 11,464명을 집계. IEA는 11월 걸프 지역 석유 수출이 하루 1,780만 배럴로 전쟁 이전보다 28% 낮다고 발표(12월 11일).",
+   "asof": "2026-12-18",
+   "source": "IOM(Middle East Monitor 인용), IEA",
+   "url": "https://www.middleeastmonitor.com/20261218-over-400000-displaced-by-escalating-hostilities-in-western-yemen-un/"
   },
   {
    "type": "분쟁",
@@ -183,31 +187,31 @@
    "countries": [
     "PAK"
    ],
-   "status": "12월 5일 발루치스탄 레코디크 광산 공격으로 8명 사망 보도. 파키스탄 정부는 12월 8일 무장단체 거점이라고 밝힌 아프가니스탄 님로즈주 시설을 공습했다고 발표했고, 아프가니스탄 탈레반 당국은 같은 날 발루치스탄 노슈키 일대의 파키스탄 정보기관 시설을 공격했다고 발표. 양측 사상자 발표는 서로 다르며 독립적으로 확인되지 않음.",
+   "status": "12월 5일 발루치스탄 레코디크 광산 공격으로 8명 사망 보도. 파키스탄 정부는 아프가니스탄 님로즈주 시설을 공습했다고 발표했고(12월 7~8일), 아프가니스탄 실권 당국(탈레반)은 12월 8일 발루치스탄 노슈키 일대를 공격했다고 발표. 양측 사상자 발표는 서로 다르며 독립적으로 확인되지 않음. 이번 주 새 공식 발표는 확인하지 못함.",
    "asof": "2026-12-10",
-   "source": "Long War Journal, Spotlight Nepal(통신사 인용)",
+   "source": "Long War Journal",
    "url": "https://www.longwarjournal.org/archives/2026/12/taliban-and-pakistan-exchange-airstrikes-following-militant-attack-in-southwest-pakistan.php"
   },
   {
    "type": "재난",
-   "name": "엘니뇨 관련 호우·홍수",
-   "where": "에콰도르 해안, 페루 북부",
+   "name": "엘니뇨 관련 호우·홍수·산사태",
+   "where": "에콰도르 해안, 페루",
    "countries": [
     "PER"
    ],
-   "status": "에콰도르 SNGR 집계로 8월 29일~12월 10일 사망 56명, 피해 인구 199,077명, 주택 피해 56,793채·파손 228채. 페루 Senamhi의 툼베스·피우라·람바예케 적색경보는 12월 7일 기준 유지, 라리베르타드에는 12월 8일까지 주황경보. 람바예케 사냐강 범람(12월 7일) 보도.",
-   "asof": "2026-12-10",
-   "source": "Teleamazonas(SNGR 인용), El Búho",
-   "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/lluvias-ecuador-56-muertos-199077-impactados-gestion-riesgos-135550/"
+   "status": "에콰도르 SNGR 집계로 8월 29일~12월 13일 사망 63명, 부상 82명, 피해·이재 인구 234,838명, 주택 피해 63,619채·파손 281채. 페루 우안카벨리카주 아센시온 지구 산사태(12월 16일)로 최소 13명 사망, 4명 실종(INDECI). NOAA는 강한~매우 강한 엘니뇨가 2027년 1~3월까지 이어질 가능성 81% 이상으로 제시(12월 10일).",
+   "asof": "2026-12-16",
+   "source": "PAHO(INDECI 인용), Diario Extra(SNGR 인용)",
+   "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026"
   },
   {
    "type": "재난",
-   "name": "부테코시 강 홍수",
+   "name": "보테코시 강 홍수",
    "where": "네팔",
    "countries": [
     "NPL"
    ],
-   "status": "국가재난당국은 12월 3일 8월 홍수 실종자 3,915명(외국인 623명, 19개국)을 사망으로 선언. 당국은 이 수치가 수습된 시신과 겹칠 수 있다고 밝힘. 수습 시신은 1,451구이며 DNA로 신원이 확인돼 가족에게 인도된 것은 112구. 사망 선언으로 유족의 보상 신청 길이 열림.",
+   "status": "국가재난당국은 12월 3일 8월 홍수 실종자 3,915명(외국인 623명, 19개국)을 사망으로 선언. 당국은 이 수치가 수습된 시신과 겹칠 수 있다고 밝힘. 수습 시신은 1,451구이며 DNA로 신원이 확인돼 가족에게 인도된 것은 112구. 이번 주 새 공식 발표는 확인하지 못함.",
    "asof": "2026-12-03",
    "source": "Al Jazeera(AFP 인용)",
    "url": "https://aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods"
@@ -227,18 +231,11 @@
  ],
  "calendar": [
   {
-   "date": "2026-12-14",
-   "title": "G20 정상회의(미국 마이애미, 12월 14~15일)",
-   "kind": "회의",
-   "countries": [],
-   "url": "https://g20.utoronto.ca/summits/2026miami.html"
-  },
-  {
    "date": "2027-01-08",
    "title": "FAO 식량가격지수 12월 수치 발표",
    "kind": "발표",
    "countries": [],
-   "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+   "url": "https://www.fao.org/worldfoodsituation/FoodPricesIndex"
   },
   {
    "date": "2027-01-14",
@@ -253,6 +250,22 @@
    "kind": "회의",
    "countries": [],
    "url": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027"
+  },
+  {
+   "date": "2027-01-26",
+   "title": "미국 연방공개시장위원회(FOMC) 회의(1월 26~27일)",
+   "kind": "회의",
+   "countries": [],
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-01-27",
+   "title": "키르기스스탄 대통령 선거",
+   "kind": "선거",
+   "countries": [
+    "KGZ"
+   ],
+   "url": "https://iacis.ru/News/IIMDD_IPA_CIS/Presidential_Elections_in_Kyrgyz_Republic_to_Take_Place_on_27_January"
   }
  ]
 }

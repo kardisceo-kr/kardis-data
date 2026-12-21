@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "GHA",
+      "date": "2026-12-18",
+      "cat": "경제",
+      "title": "가나 의회, 2027년 예산 4,210억 세디 지출 승인…의무지출 약 60%",
+      "summary": "가나 의회는 12월 18일 재무장관이 제출한 2027년 세출법안을 통과시켰다. 총지출은 4,210억 세디이며 의무지출이 약 2,520억 세디(60%)다. 공공부문 임금 1,141억 세디, 자본지출 1,040억 세디가 포함됐다.",
+      "source": "Adom Online",
+      "url": "https://www.adomonline.com/parliament-approves-gh%e2%82%b5421bn-budget-for-2027-with-60-already-committed/",
+      "why": "사업 상대 부처의 2027년 배정액과 대응자금 항목이 승인안에 반영됐는지 확인할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "PER",
       "date": "2026-12-18",
@@ -11,6 +22,17 @@
       "source": "비바100 / Andina",
       "url": "https://viva100.com/article/20261218500105",
       "why": "2027년 이후 국가협력전략 개편에 따라 보건 외 산업·디지털 분야 사업의 지표·자료원 설계를 새로 점검해야 한다.",
+      "verified": true
+    },
+    {
+      "iso3": "LAO",
+      "date": "2026-12-17",
+      "cat": "경제",
+      "title": "중국·라오스·태국, 메콩강 철도교 2030년까지 완공 합의…비엔티안~농카이 연결",
+      "summary": "중국·라오스·태국은 12월 초 3국 철도연계 실무회의에서 비엔티안과 태국 농카이를 잇는 메콩강 철도교를 2030년까지 완공하기로 합의했다. 중국국가철도그룹 부총경리가 대표단을 이끌었고, 라오스 국영 통신(KPL)이 이를 보도했다.",
+      "source": "SCMP(라오스 국영 통신 인용)",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378430/chinas-pan-asian-railway-vision-takes-shape-mekong-river-bridge-deal",
+      "why": "비엔티안 일대 대형 인프라 공사 일정에 따른 물류·교통 변화가 사업 현장 접근과 자재 조달에 미치는지 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -69,6 +91,17 @@
       "verified": true
     },
     {
+      "iso3": "PHL",
+      "date": "2026-12-15",
+      "cat": "경제",
+      "title": "필리핀 2027년 예산 7.2조 페소, 상·하원 조정위 합의…23일 비준 목표",
+      "summary": "필리핀 상·하원 양원협의회가 12월 15일 새벽 7조 2천억 페소 규모 2027년 일반예산안 조정을 마쳤다. 의료지원 프로그램(MAP) 예산은 상원안 215.7억 페소에서 403.7억 페소로 늘었다. 양원은 12월 23일 비준을 목표로 하며 대통령 서명은 연내 예상된다.",
+      "source": "GMA News",
+      "url": "https://gmanetwork.com/news/topstories/nation/1012641/bicam-approves-p7-2-trillion-budget-for-2027/story",
+      "why": "2027년 예산 확정 뒤 사업 관련 부처·지방정부 배정액과 집행 시기를 확인해 상대국 부담 예산 일정에 반영할 필요가 있다.",
+      "verified": true
+    },
+    {
       "iso3": "SEN",
       "date": "2026-12-15",
       "cat": "경제",
@@ -77,6 +110,17 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
       "why": "정부 예산 집행과 IMF 프로그램 승인 일정이 사업 예산 이관·대응자금 확보에 미치는 영향을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "ETH",
+      "date": "2026-12-14",
+      "cat": "정치",
+      "title": "수단, 에티오피아 국경 RSF 병력 집결 주장하며 국제사회 압박 요청…이집트 등 우려 성명",
+      "summary": "수단 외교부는 12월 14일 에티오피아 쪽 국경에 신속지원군(RSF) 병력이 집결했다며 국제사회의 압력을 요청했다. 이집트·사우디·튀르키예 등은 '중대한 우려'를 담은 공동성명을 냈다. 같은 주 북부에서는 티그라이군과 연방군이 메켈레 북동쪽에서 교전했다는 ACLED 자료가 보고됐다.",
+      "source": "Critical Threats(ISW)",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review",
+      "why": "북부·서부 접경 지역 사업 현장의 이동 제한과 인력 안전 점검 체계를 갱신할 필요가 있다.",
       "verified": true
     },
     {
@@ -110,6 +154,17 @@
       "source": "파키스탄 중앙은행(SBP)",
       "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf",
       "why": "물가가 여전히 두 자릿수 근처라 현지 조달 단가와 사업비 환산 기준을 분기별로 다시 확인할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "KGZ",
+      "date": "2026-12-13",
+      "cat": "정치",
+      "title": "키르기스스탄 선관위, 자파로프 등 후보 3명 서명 검증 완료…후보 등록은 23일까지",
+      "summary": "키르기스스탄 중앙선관위는 12월 13일 자파로프(6만 건), 카세노프(45,495건), 칼마마토프(36,469건)의 서명 검증을 마치고 모두 유효하다고 밝혔다. 12월 4일에는 소론쿨로바·마살리예프 서명도 유효 판정을 받았다. 선관위는 12월 23일까지 후보 등록을 결정해야 하며 대선은 2027년 1월 27일이다.",
+      "source": "Economist.kg",
+      "url": "https://economist.kg/en/cec-validates-signatures-japarov-kasenov-kalmamatov/",
+      "why": "선거운동 시작과 1월 27일 투표 전후 일정이 정부 협의·현장 방문 계획과 겹치는지 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -3041,13 +3096,13 @@
   ],
   "checked": {
     "NPL": "2026-12-21",
-    "GHA": "2026-12-20",
+    "GHA": "2026-12-22",
     "EGY": "2026-12-16",
     "KHM": "2026-12-17",
     "AZE": "2026-12-17",
     "PAK": "2026-12-18",
-    "LAO": "2026-12-19",
-    "KGZ": "2026-12-20",
+    "LAO": "2026-12-22",
+    "KGZ": "2026-12-22",
     "MNG": "2026-12-16",
     "RWA": "2026-12-16",
     "BGD": "2026-12-17",
@@ -3056,8 +3111,8 @@
     "SEN": "2026-12-21",
     "UZB": "2026-12-21",
     "PER": "2026-12-21",
-    "PHL": "2026-12-20",
-    "ETH": "2026-12-20",
+    "PHL": "2026-12-22",
+    "ETH": "2026-12-22",
     "IDN": "2026-12-20",
     "BOL": "2026-12-20",
     "TZA": "2026-12-17",

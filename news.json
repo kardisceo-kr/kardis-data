@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
     {
@@ -22,6 +22,17 @@
       "source": "비바100 / Andina",
       "url": "https://viva100.com/article/20261218500105",
       "why": "2027년 이후 국가협력전략 개편에 따라 보건 외 산업·디지털 분야 사업의 지표·자료원 설계를 새로 점검해야 한다.",
+      "verified": true
+    },
+    {
+      "iso3": "EGY",
+      "date": "2026-12-17",
+      "cat": "경제",
+      "title": "이집트 중앙은행, 올해 마지막 회의서 예금금리 20% 동결…11월 물가 14.3% 반영",
+      "summary": "이집트 중앙은행 통화정책위원회는 2026년 마지막 회의에서 하룻밤 예금금리 20%, 대출금리 21%를 유지했다. 11월 헤드라인·근원 물가가 모두 연 14.3%로 올랐고, 최근 연료가격 인상의 2차 파급과 12월 기저효과를 변수로 언급했다. 2027년 4분기 물가 목표는 7%(±2%p)다.",
+      "source": "Ahram Online",
+      "url": "https://english.ahram.org.eg/News/586140.aspx",
+      "why": "물가 상승이 이어지는 만큼 현지 조달 단가와 인건비 등 이집트 사업의 현지통화 예산 가정을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -91,6 +102,17 @@
       "verified": true
     },
     {
+      "iso3": "RWA",
+      "date": "2026-12-15",
+      "cat": "경제",
+      "title": "르완다 3분기 GDP 전년 대비 8.6% 성장…산업 12%, 서비스 9%",
+      "summary": "르완다 통계청(NISR)이 12월 공개한 2026년 3분기 국민계정에서 실질 GDP가 전년 동기 대비 8.6% 증가했다. 산업 부문이 12%, 서비스 부문이 9% 늘었고 농업은 2% 증가에 그쳤다.",
+      "source": "르완다 통계청(NISR)",
+      "url": "https://statistics.gov.rw/sites/default/files/documents/2026-12/GDP%20National%20Accounts%202026%20Q3.pdf",
+      "why": "농업 성장이 낮은 상태에서 물가가 높아, 농촌·식량 관련 사업의 수혜자 지표와 비용 가정을 함께 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
       "iso3": "PHL",
       "date": "2026-12-15",
       "cat": "경제",
@@ -110,6 +132,17 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
       "why": "정부 예산 집행과 IMF 프로그램 승인 일정이 사업 예산 이관·대응자금 확보에 미치는 영향을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "IDN",
+      "date": "2026-12-14",
+      "cat": "경제",
+      "title": "인도네시아 11월까지 보조금·보상금 지출 475조 루피아…연간 예산의 106%",
+      "summary": "인도네시아 재무부는 12월 14일 월례 예산 설명회에서 2026년 11월까지 보조금·보상금 지출이 475.3조 루피아(약 269억 달러)로 연간 예산 대비 106.3%라고 밝혔다. 전년 동기보다 37.7% 늘었고, 루피아 약세에 따른 수입 연료 비용 증가가 주된 이유로 제시됐다.",
+      "source": "Indonesia Business Post(재무부 발표 보도)",
+      "url": "https://indonesiabusinesspost.com/8076/national-resilience/indonesia-s-subsidy-and-compensation-spending-reaches-us-26-9-billion-through-november",
+      "why": "재정 부담이 커진 상황이므로 인도네시아 협력사업의 상대국 부담금과 예산 집행 시기에 영향이 없는지 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -3081,30 +3114,19 @@
       "url": "https://www.khaleejtimes.com/world/asia/missing-climbers-guides-nepal-avalanche-himlung-peak",
       "why": "고산지대 사업지 출장 계획 시 기상·산악 경보와 구조·이송 체계를 점검할 필요가 있습니다.",
       "verified": true
-    },
-    {
-      "iso3": "IDN",
-      "date": "2026-09-23",
-      "cat": "경제",
-      "title": "인도네시아 중앙은행, 기준금리 5.75% 동결…루피아 달러당 17,855",
-      "summary": "인도네시아 중앙은행은 9월 22~23일 이사회에서 기준금리를 5.75%로 유지했다. 9월 22일 루피아 환율은 달러당 17,855루피아로 8월 말보다 0.78% 약세였다. 중앙은행은 환율 안정을 위해 외국인 투자 유치 유인과 환헤지 스왑 프리미엄 인하 대상을 확대한다고 밝혔다.",
-      "source": "Katadata Databoks",
-      "url": "https://databoks.katadata.co.id/en/monetary/statistics/6ab3b65f1366d/bi-holds-benchmark-interest-rate-at-575-in-september-2026",
-      "why": "현지통화 기준 예산과 달러 기준 약정액의 환율 가정을 점검할 필요가 있음.",
-      "verified": true
     }
   ],
   "checked": {
     "NPL": "2026-12-21",
     "GHA": "2026-12-22",
-    "EGY": "2026-12-16",
+    "EGY": "2026-12-23",
     "KHM": "2026-12-17",
     "AZE": "2026-12-17",
     "PAK": "2026-12-18",
     "LAO": "2026-12-22",
     "KGZ": "2026-12-22",
-    "MNG": "2026-12-16",
-    "RWA": "2026-12-16",
+    "MNG": "2026-12-23",
+    "RWA": "2026-12-23",
     "BGD": "2026-12-17",
     "UGA": "2026-12-17",
     "VNM": "2026-12-21",
@@ -3113,8 +3135,8 @@
     "PER": "2026-12-21",
     "PHL": "2026-12-22",
     "ETH": "2026-12-22",
-    "IDN": "2026-12-20",
-    "BOL": "2026-12-20",
+    "IDN": "2026-12-23",
+    "BOL": "2026-12-23",
     "TZA": "2026-12-17",
     "LKA": "2026-12-18",
     "KEN": "2026-12-18",

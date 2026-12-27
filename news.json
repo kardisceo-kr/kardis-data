@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "PER",
+      "date": "2026-12-25",
+      "cat": "재난",
+      "title": "페루, 엘니뇨 대응 긴급명령 026-2026 공포…2027년 말까지 배수·급수 시설 한시 특례",
+      "summary": "긴급명령 026-2026이 관보에 게재됐다. 비상사태 지정 지역에서 주거건설위생부가 우수 배수시설을 임시 관리하고 군이 펌프·장비를 투입할 수 있으며, 긴급 배수 공사는 지자체 허가 없이 진행할 수 있다. 가옥 붕괴 가구에 대한 임대 보조금도 2026년에 한해 허용되며, 특례는 2027년 12월 31일까지 적용된다.",
+      "source": "Agencia Andina",
+      "url": "https://andina.pe/ingles/noticia-peru-approves-extraordinary-economic-measures-for-nino-through-the-end-of-2027-1105113.aspx",
+      "why": "비상사태 지역 사업장은 조달·인허가 특례가 현장 사업 일정에 적용되는지 확인할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "UZB",
+      "date": "2026-12-25",
+      "cat": "경제",
+      "title": "우즈베키스탄 대통령 연례 연설…세계은행, 7~10년 단위 100억 달러 이상 협력 프로그램 제안",
+      "summary": "미르지요예프 대통령은 12월 25일 의회·국민 대상 연설에서 세계은행그룹이 최소 100억 달러 규모, 7~10년 이행 기간의 장기 프로그램을 제안했다고 밝혔다. 기존 3~4년 단위 계획에서 바뀐 방식이다. 11월에는 S&P가 국가신용등급을 BB+(전망 안정)로 올렸다.",
+      "source": "Kun.uz",
+      "url": "https://kun.uz/en/news/2026/12/25/world-bank-offers-uzbekistan-10-year-cooperation-programs-worth-10-billion-66540",
+      "why": "국제기구 장기 프로그램과 한국 사업의 분야가 겹치는지 확인할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "NPL",
       "date": "2026-12-23",
@@ -22,6 +44,39 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/banking/bangladesh-bank-cuts-policy-rate-50-basis-points-9-1641026",
       "why": "현지 금리·물가 흐름이 바뀌므로 현지통화 집행 계획과 사업비 단가 가정을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "PER",
+      "date": "2026-12-22",
+      "cat": "경제",
+      "title": "페루 경제재정부, 엘니뇨로 성장률 2026년 1.2%p·2027년 1.5%p 하락 추정",
+      "summary": "엘미르 쿠바 경제재정부 장관은 기자회견에서 엘니뇨가 성장률을 2026년 1.2%p, 2027년 1.5%p 낮출 것으로 추정했다. 어업은 40% 위축됐고 농업은 10월 정규직 일자리 1만6천 개가 줄었다. 정부는 약 180억 솔 규모 경기대응 조치를 밝혔고 1월 의회에 추경을 제출할 예정이다.",
+      "source": "La República",
+      "url": "https://larepublica.pe/economia/2026/12/22/mef-estima-que-fenomeno-el-nino-restara-15-puntos-al-pbi-de-peru-en-2027-hnews-527340",
+      "why": "1월 추경 편성 결과에 따라 지방·농어촌 대상 사업의 예산과 일정 변동이 있는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "SEN",
+      "date": "2026-12-22",
+      "cat": "경제",
+      "title": "세네갈 경제재정계획부 장관 \"IMF 프로그램에도 공공투자·사회지출 유지\"",
+      "summary": "셰이크 디바 장관은 IMF 프로그램이 긴축을 뜻하지 않는다며 공공투자를 GDP 대비 약 7.5%로 유지하고 2027년 사회지출 하한을 2,500억 CFA프랑으로 보장한다고 밝혔다. 가족안전 급여에 1,400억 CFA프랑을 편성하고 행정기관 19곳을 정비한다. 중동 위기로 2026년 에너지 보조금은 약 8,000억 CFA프랑으로 당초의 약 3배다.",
+      "source": "Le Soleil(AllAfrica)",
+      "url": "https://fr.allafrica.com/stories/202612230226.html",
+      "why": "2027년 예산·보조금 조정 방향에 따라 정부 상대 협력사업의 대응자금 확보 일정을 확인할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "NPL",
+      "date": "2026-12-22",
+      "cat": "재난",
+      "title": "네팔 내각, 라수와·보테코시 홍수 이재민 정착에 국유지·전력공사 부지 활용 결정",
+      "summary": "12월 22일 내각은 라수와~보테코시 홍수로 집을 잃은 가구의 영구 주택과 기반시설에 정부 소유지와 네팔전력공사 소유 부지를 쓰기로 했다. 지정 산림지 활용과 토지취득법에 따른 사유지 취득 절차도 시작한다. 대상 지역은 라수와·누와코트 군이다.",
+      "source": "Spotlight Nepal",
+      "url": "https://www.spotlightnepal.com/2026/12/22/government-use-nea-owned-land-resettlement-families-displaced-bhotekoshi-floods/",
+      "why": "라수와·누와코트 일대 사업지는 이재민 정착 부지와 겹치는지 확인할 필요가 있다.",
       "verified": true
     },
     {
@@ -3279,21 +3334,10 @@
       "url": "https://www.riotimesonline.com/kenya-inflation-6-8-per-cent-september-2026/",
       "why": "물가 상승에 따른 현지 조달·인건비 단가 재산정 필요성을 점검할 것.",
       "verified": true
-    },
-    {
-      "iso3": "NPL",
-      "date": "2026-09-27",
-      "cat": "재난",
-      "title": "네팔 힘룽 히말 베이스캠프 눈사태, 사망·실종자 발생",
-      "summary": "9월 27일 네팔 북서부 힘룽 히말(해발 7,126m) 베이스캠프에 눈사태가 덮쳐 가이드 등 사망자와 다수의 실종자가 발생했다. 악천후로 구조대 도착이 늦어졌고 사망·실종자 수는 보도마다 집계가 다르다.",
-      "source": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/asia/missing-climbers-guides-nepal-avalanche-himlung-peak",
-      "why": "고산지대 사업지 출장 계획 시 기상·산악 경보와 구조·이송 체계를 점검할 필요가 있습니다.",
-      "verified": true
     }
   ],
   "checked": {
-    "NPL": "2026-12-26",
+    "NPL": "2026-12-28",
     "GHA": "2026-12-27",
     "EGY": "2026-12-23",
     "KHM": "2026-12-24",
@@ -3305,10 +3349,10 @@
     "RWA": "2026-12-23",
     "BGD": "2026-12-24",
     "UGA": "2026-12-24",
-    "VNM": "2026-12-26",
-    "SEN": "2026-12-26",
-    "UZB": "2026-12-26",
-    "PER": "2026-12-26",
+    "VNM": "2026-12-28",
+    "SEN": "2026-12-28",
+    "UZB": "2026-12-28",
+    "PER": "2026-12-28",
     "PHL": "2026-12-27",
     "ETH": "2026-12-27",
     "IDN": "2026-12-23",

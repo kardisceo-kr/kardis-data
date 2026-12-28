@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
     {
@@ -25,6 +25,28 @@
       "verified": true
     },
     {
+      "iso3": "PHL",
+      "date": "2026-12-23",
+      "cat": "경제",
+      "title": "필리핀 상·하원 조정위, 2027년 예산 7.2조 페소 최종 보고서 서명…대통령 서명 대기",
+      "summary": "양원 조정위원회가 12월 23일 2027년 예산 7.2조 페소(2026년 6.793조 대비 약 6% 증가) 보고서에 서명했다. 공공사업도로부(DPWH)는 6,490.6억 페소, 건강보험공사 보조금은 773.4억 페소로 상원안보다 약 170억 페소 적다. 대통령이 연내 서명하면 올해 1월처럼 전년도 예산을 재사용하는 상황을 피하며, 30일 안에 서명하지 않으면 자동 법률이 된다.",
+      "source": "Philstar",
+      "url": "https://philstar.com/headlines/2026/12/23/2578686/bicam-signs-report-p72-trillion-2027-budget",
+      "why": "2027년 사업비 집행 시점과 인프라·보건 분야 예산 배정이 대통령 서명 결과에 따라 달라지는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "KGZ",
+      "date": "2026-12-23",
+      "cat": "정치",
+      "title": "키르기스스탄 대선 선거운동 시작…후보 9명, 2027년 1월 27일 투표",
+      "summary": "선거운동은 12월 23일 시작해 2027년 1월 26일 오전 8시까지 이어진다. 후보는 집회·토론·온라인 매체로 운동할 수 있으나 해외 제작 홍보물과 외국 매체 이용은 금지된다. 후보 3명은 공정선거 각서에 서명하지 않았다.",
+      "source": "Daryo",
+      "url": "https://daryo.uz/en/2026/12/24/kyrgyzstan-begins-presidential-election-campaign-with-nine-candidates-in-race/",
+      "why": "선거 기간 중 현장 방문·행사 일정과 정부 승인 절차의 지연 가능성을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
       "iso3": "NPL",
       "date": "2026-12-23",
       "cat": "정치",
@@ -44,6 +66,17 @@
       "source": "The Business Standard",
       "url": "https://www.tbsnews.net/economy/banking/bangladesh-bank-cuts-policy-rate-50-basis-points-9-1641026",
       "why": "현지 금리·물가 흐름이 바뀌므로 현지통화 집행 계획과 사업비 단가 가정을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "GHA",
+      "date": "2026-12-22",
+      "cat": "경제",
+      "title": "가나 세디, 12월 14~21일 달러 대비 1.35% 하락…달러 매도율 12.00세디",
+      "summary": "가나 중앙은행 자료에 따르면 세디는 12월 14~21일 사이 달러 대비 1.35% 하락해 달러 매도율이 11.84세디에서 12.00세디로 올랐다. 파운드는 15.29에서 15.34세디, 유로는 12.78에서 12.82세디로 움직였다. 중앙은행 환율은 은행 간 평균이라 시중 환전소 환율과 다를 수 있다.",
+      "source": "GhanaWeb(Business Post 인용)",
+      "url": "https://www.ghanaweb.com/GhanaHomePage/business/artikel.php?ID=2067149&nav=next",
+      "why": "세디 약세가 달러 기준 사업비 환산과 현지 지급 계획에 미치는 영향을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -88,6 +121,17 @@
       "source": "Kun.uz",
       "url": "https://kun.uz/en/news/2026/12/22/senate-approves-uzbekistans-2027-budget-with-deficit-capped-at-3-of-gdp-65974",
       "why": "예산과 세율이 확정돼 현지 사업비 집행과 면세·세금 처리 기준이 달라지는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "GHA",
+      "date": "2026-12-21",
+      "cat": "경제",
+      "title": "가나 야당, 코코아 구매업체 미지급금 110억 세디 넘는다며 농가 대금 지연 경고",
+      "summary": "야당 의원단은 코코아위원회(COCOBOD)가 구매업체에 지급할 금액이 110억 세디를 넘는다고 주장했다. 정부가 약속한 32억 세디 중 6억 세디만 지급됐다는 것이다. 구매업체는 9월 25일 시즌 시작 후 20만 톤 넘게 매입했으며, 야당은 구매 중단과 2025년 같은 지급 지연을 우려했다.",
+      "source": "GhanaWeb",
+      "url": "https://www.ghanaweb.com/GhanaHomePage/business/artikel.php?ID=2067016&nav=next",
+      "why": "야당 측 주장이므로 정부·COCOBOD 입장을 확인하고, 농촌 소득을 전제하는 사업의 수혜자 참여 여건을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -187,6 +231,28 @@
       "source": "비바100 / Andina",
       "url": "https://viva100.com/article/20261218500105",
       "why": "2027년 이후 국가협력전략 개편에 따라 보건 외 산업·디지털 분야 사업의 지표·자료원 설계를 새로 점검해야 한다.",
+      "verified": true
+    },
+    {
+      "iso3": "ETH",
+      "date": "2026-12-17",
+      "cat": "경제",
+      "title": "에티오피아 9월 물가 14.9%, IMF 통화정책 강화 촉구…중앙은행 정책금리 16% 유지",
+      "summary": "중앙은행 통화정책위원회는 9월 물가를 14.9%로 밝혔고, 11월 회의에서 정책금리를 16%로 유지했다. IMF 보고서는 에티오피아가 식품 물가 상승률이 50개월 내내 10%를 넘은 6개국에 포함된다고 분석하고, 재정·통화 정책 공조와 물가 기대 관리를 권고했다. IMF는 6월 점검에서 물가가 전망을 벗어나면 추가 긴축에 대비하라고 했다.",
+      "source": "Capital Ethiopia",
+      "url": "https://capitalethiopia.com/2026/12/17/ethiopia-faces-mounting-inflation-risks-as-imf-calls-for-stronger-monetary-policy/",
+      "why": "물가 상승이 사업비 단가와 현지 인건비 가정에 미치는 영향을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "ETH",
+      "date": "2026-12-17",
+      "cat": "정치",
+      "title": "티그라이 지방정부, 아프리카연합에 에티오피아 개헌 지지 재고 요청",
+      "summary": "티그라이 지방정부 대통령실은 아프리카연합(AU) 집행위원장에게 에티오피아 헌법 개정 지지를 재고하라고 요청했다. 개정안은 12월 3일 승인됐으며 2027년 4월부터 총리를 행정 대통령으로 바꾸고 민족의 분리 권리를 삭제한다. 티그라이는 개정 과정에서 배제됐고 6년째 연방 의회에 대표가 없다고 주장했다.",
+      "source": "AllAfrica(Addis Standard 인용)",
+      "url": "https://allafrica.com/view/group/main/main/id/00099224.html",
+      "why": "티그라이 지역 사업과 2027년 4월 정권 구조 변경이 승인·이행 절차에 미치는 영향을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -418,6 +484,17 @@
       "source": "파키스탄 중앙은행(SBP)",
       "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf",
       "why": "물가가 여전히 두 자릿수 근처라 현지 조달 단가와 사업비 환산 기준을 분기별로 다시 확인할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "LAO",
+      "date": "2026-12-13",
+      "cat": "경제",
+      "title": "라오스 2026~2030 개발계획 재원 약 80억 달러 부족…높은 물가·부채 부담 지속",
+      "summary": "재무부에 따르면 2026~2030년 국가 사회경제개발계획에 약 178억 달러가 필요하나 확보된 재원은 98억 달러로 약 80억 달러가 부족하다. 세계은행은 2026년 성장률을 3.8%로 전망했고, 물가는 높은 수준이 이어져 가계 구매력이 줄고 있다. 라오스는 11월 24일 유엔 최빈국(LDC) 지위에서 졸업했다.",
+      "source": "The Star(Bernama 인용)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/laos-in-2026-bold-step-into-2027-with-a-thinner-economic-cushion",
+      "why": "재원 부족이 정부 대응자금과 신규 사업 승인 속도에 영향을 주는지 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -946,6 +1023,17 @@
       "source": "APA 통신",
       "url": "https://en.apa.az/finance/azerbaijans-central-bank-foreign-exchange-reserves-approach-155-billion-539777",
       "why": "환율 안정 여건을 참고해 현지통화 예산 환산 가정을 점검할 필요가 있음.",
+      "verified": true
+    },
+    {
+      "iso3": "KGZ",
+      "date": "2026-12-01",
+      "cat": "경제",
+      "title": "키르기스스탄 중앙은행, 기준금리 12% 유지…11월 물가 10.8%로 둔화",
+      "summary": "중앙은행 이사회는 11월 30일 기준금리를 12%로 유지하기로 하고 12월 1일부터 적용했다. 연 물가 상승률은 9월 12.2%에서 11월 10.8%로 낮아졌으며 중기 목표는 5~7%다. 다음 정례 이사회는 2027년 1월 25일이다.",
+      "source": "Trend",
+      "url": "https://www.trend.az/casia/kyrgyzstan/4252490.html",
+      "why": "물가·환율 가정과 현지 단가 조정 필요성을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -3338,13 +3426,13 @@
   ],
   "checked": {
     "NPL": "2026-12-28",
-    "GHA": "2026-12-27",
+    "GHA": "2026-12-29",
     "EGY": "2026-12-23",
     "KHM": "2026-12-24",
     "AZE": "2026-12-24",
     "PAK": "2026-12-25",
-    "LAO": "2026-12-27",
-    "KGZ": "2026-12-26",
+    "LAO": "2026-12-29",
+    "KGZ": "2026-12-29",
     "MNG": "2026-12-27",
     "RWA": "2026-12-23",
     "BGD": "2026-12-24",
@@ -3353,8 +3441,8 @@
     "SEN": "2026-12-28",
     "UZB": "2026-12-28",
     "PER": "2026-12-28",
-    "PHL": "2026-12-27",
-    "ETH": "2026-12-27",
+    "PHL": "2026-12-29",
+    "ETH": "2026-12-29",
     "IDN": "2026-12-23",
     "BOL": "2026-12-27",
     "TZA": "2026-12-24",

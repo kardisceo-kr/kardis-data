@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "IDN",
+      "date": "2026-12-25",
+      "cat": "재난",
+      "title": "인도네시아 연말 우기 홍수·산사태 잇따라…국가재난청, 2026년 재난 2,758건 집계",
+      "summary": "국가재난청(BNPB)은 12월 23일 기준 올해 재난이 2,758건이며 대부분 수문기상 재난이라고 밝혔다. 12월 22~25일 북수마트라·잠비·서자바·중부자바 등에서 홍수와 산사태로 가옥 침수와 도로 차단이 보고됐다. 중부자바 테갈·워노소보는 2027년 5월 31일까지 비상경계 상태다.",
+      "source": "Bisnis.com·Koran Jakarta(BNPB 집계 인용)",
+      "url": "https://kabar24.bisnis.com/read/20261226/15/2032149/situasi-dan-penanganan-bencana-di-tanah-air-25-desember-2026",
+      "why": "연말·우기 동안 사업지의 접근로·현장 일정과 비상경계 지역 포함 여부를 점검할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "PER",
       "date": "2026-12-25",
@@ -484,6 +495,17 @@
       "source": "파키스탄 중앙은행(SBP)",
       "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf",
       "why": "물가가 여전히 두 자릿수 근처라 현지 조달 단가와 사업비 환산 기준을 분기별로 다시 확인할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "MNG",
+      "date": "2026-12-13",
+      "cat": "정치",
+      "title": "몽골 조기 대선 해외 투표 2027년 2월 13~14일…선관위 해외투표 중앙위원회 구성",
+      "summary": "몽골 총선거위원회는 2월 25일 치르는 임시 대통령 선거의 해외 투표일을 2027년 2월 13~14일로 정했다. 외교부 제안으로 국가비서관이 위원장인 7인 중앙위원회를 꾸렸고, 아이막과 수도에도 지역 선거위원회가 구성됐다.",
+      "source": "Montsame(Qazinform 인용)",
+      "url": "https://qazinform.com/news/mongolia-sets-overseas-voting-dates-for-2027-presidential-election-5e55c9",
+      "why": "선거 기간(2027년 2~3월) 현지 출장·정부 면담·행사 일정이 겹치는지 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -3389,52 +3411,19 @@
       "url": "https://www.bloomberg.com/news/articles/2026-10-01/peru-s-inflation-accelerates-to-fastest-pace-in-three-years",
       "why": "물가 상승이 현지 비용 가정에 미치는 영향을 점검할 것.",
       "verified": false
-    },
-    {
-      "iso3": "LKA",
-      "date": "2026-09-30",
-      "cat": "경제",
-      "title": "스리랑카 9월 물가 8.0%로 보합, 3년 만의 높은 수준 유지",
-      "summary": "콜롬보 소비자물가(CCPI) 상승률이 9월 8.0%로 전월과 같았고 식품 물가는 8.7%로 소폭 올랐다. 전월 대비 상승률은 0.1%다. 중앙은행은 9월 회의에서 정책금리를 8.75%로 유지했다.",
-      "source": "Newswire(통계청 자료)",
-      "url": "https://www.newswire.lk/v160",
-      "why": "물가와 금리 수준이 현지 인건비·조달 단가 가정에 반영되어 있는지 점검해야 한다.",
-      "verified": true
-    },
-    {
-      "iso3": "KHM",
-      "date": "2026-09-30",
-      "cat": "사회",
-      "title": "캄보디아 총리, 2027년 의류·신발 업종 최저임금 월 212달러로 결정",
-      "summary": "훈 마네트 총리가 최저임금위원회 표결 뒤 2027년 의류·섬유·신발·여행용품 업종 최저임금을 월 212달러로 발표했다. 현행 210달러에서 2달러 오른 수준이며 2027년 1월 1일부터 적용된다. 해당 업종 공장은 1,800여 곳, 노동자는 약 110만 명이다.",
-      "source": "The Star",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/30/cambodia-raises-monthly-minimum-wage-for-garment-workers-to-us212-for-2027",
-      "why": "봉제 분야 일자리·직업훈련 사업은 임금 기준 변경에 따른 사업비와 성과지표 목표값 조정 여부를 점검할 필요가 있습니다.",
-      "verified": true
-    },
-    {
-      "iso3": "KEN",
-      "date": "2026-09-30",
-      "cat": "경제",
-      "title": "케냐 9월 물가상승률 6.8%, 2024년 1월 이후 최고",
-      "summary": "케냐 통계청 발표 기준 9월 물가상승률은 6.8%로 석 달 연속 올랐다. 식품 9.5%, 교통 15.6% 상승이 두드러졌고 휘발유는 리터당 약 215실링이다.",
-      "source": "Rio Times",
-      "url": "https://www.riotimesonline.com/kenya-inflation-6-8-per-cent-september-2026/",
-      "why": "물가 상승에 따른 현지 조달·인건비 단가 재산정 필요성을 점검할 것.",
-      "verified": true
     }
   ],
   "checked": {
     "NPL": "2026-12-28",
     "GHA": "2026-12-29",
-    "EGY": "2026-12-23",
+    "EGY": "2026-12-30",
     "KHM": "2026-12-24",
     "AZE": "2026-12-24",
     "PAK": "2026-12-25",
     "LAO": "2026-12-29",
     "KGZ": "2026-12-29",
-    "MNG": "2026-12-27",
-    "RWA": "2026-12-23",
+    "MNG": "2026-12-30",
+    "RWA": "2026-12-30",
     "BGD": "2026-12-24",
     "UGA": "2026-12-24",
     "VNM": "2026-12-28",
@@ -3443,8 +3432,8 @@
     "PER": "2026-12-28",
     "PHL": "2026-12-29",
     "ETH": "2026-12-29",
-    "IDN": "2026-12-23",
-    "BOL": "2026-12-27",
+    "IDN": "2026-12-30",
+    "BOL": "2026-12-30",
     "TZA": "2026-12-24",
     "LKA": "2026-12-25",
     "KEN": "2026-12-25",

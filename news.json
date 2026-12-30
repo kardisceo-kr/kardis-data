@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "UGA",
+      "date": "2026-12-30",
+      "cat": "경제",
+      "title": "우간다 중앙은행 총재, 2027년 물가 추가 상승 경고…향후 12개월 평균 7.5~8.0% 전망",
+      "summary": "우간다 중앙은행 총재가 11월 통화정책 성명에서 물가 전망을 상향했다고 밝히며 2027년에도 물가가 더 오를 수 있다고 말했다. 향후 12개월 평균 물가는 7.5~8.0%, 핵심물가는 6.0~6.5%로 전망되며 모두 중기 목표 5%를 웃돈다. 기준금리는 12%로 유지됐고 11월 물가는 7.2%였다.",
+      "source": "Business Times Uganda",
+      "url": "https://businesstimesug.com/bou-governor-warns-inflation-will-climb-further-in-2027/",
+      "why": "2027년 사업비 집행 시 현지 물가 상승과 실링화 약세를 반영한 예산 점검이 필요하다.",
+      "verified": true
+    },
+    {
+      "iso3": "KHM",
+      "date": "2026-12-26",
+      "cat": "정치",
+      "title": "캄보디아·태국 휴전 1년…국경 병력 배치 그대로, 국경 주민 약 2만 명 귀환 못 해",
+      "summary": "12월 27일 휴전 1주년을 앞두고 총격은 멈췄지만 양국 병력 배치는 대체로 그대로다. 캄보디아는 태국군이 분쟁 지역에 남아 있다고 밝혔고 접경 민간인 약 2만 명이 집에 돌아가지 못하고 있다. 캄보디아는 12월 12일 태국과의 해상 직접 협상을 탐색하기로 했으나 UNCLOS 조정 절차는 유지한다.",
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/cambodia-and-thailand-enter-2027-with-differing-expectations-a-year-after-ceasefire",
+      "why": "접경 지역 사업장 접근성과 안전 점검 계획을 유지하고 국경 상황 변화를 지속 확인할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "IDN",
       "date": "2026-12-25",
@@ -187,6 +209,17 @@
       "source": "Xinhua·CGTN",
       "url": "https://news.cgtn.com/news/2026-12-21/Kyrgyzstan-s-election-commission-registers-9-presidential-candidates-1T30m7aPQ7m/p.html",
       "why": "선거운동과 투표 기간에 현장 방문·행사 일정이 영향을 받을 수 있어 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "TZA",
+      "date": "2026-12-18",
+      "cat": "경제",
+      "title": "탄자니아 재무장관, 상반기 성장률 6.3%·물가 4.2% 발표…공공부채 465억 달러",
+      "summary": "탄자니아 재무장관이 12월 15일 발표한 수치로 2026년 상반기 GDP는 6.3% 성장했고 물가는 4.2%였다. 7~11월 세수는 16.41조 실링으로 목표를 7.6% 웃돌았으며 10월 말 공공부채는 464.9억 달러로 전년 대비 13.67% 늘었다. 정부는 비전 2050 재원의 70%를 민간에서 조달할 계획이다.",
+      "source": "allAfrica",
+      "url": "https://allafrica.com/stories/202612180472.html",
+      "why": "정부 재원이 민간 조달 중심으로 바뀌는 만큼 협력사업의 정부 분담금 확보 여부를 확인할 필요가 있다.",
       "verified": true
     },
     {
@@ -396,6 +429,17 @@
       "source": "Kun.uz",
       "url": "https://kun.uz/en/news/2026/12/16/central-bank-keeps-key-rate-unchanged-at-14-as-inflation-risks-persist-65093",
       "why": "현지 조달·인건비 단가가 물가 상승에 따라 변동될 수 있는지 계약 단가 조정 조건을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "AZE",
+      "date": "2026-12-15",
+      "cat": "경제",
+      "title": "아제르바이잔 의회, 2027년 국가예산 3차 독회 통과…지출 424.6억 마나트, 유가 65달러 가정",
+      "summary": "아제르바이잔 의회가 2027년 국가예산안을 3차 독회에서 채택했다. 지출은 424.57억 마나트, 수입은 392.54억 마나트이며 유가는 배럴당 65달러로 가정했다. 통합예산 적자는 GDP의 약 2%인 27.6억 마나트다.",
+      "source": "Trend News Agency",
+      "url": "https://trend.az/azerbaijan/4257826.html",
+      "why": "2027년 국가예산 확정에 따라 현지 정부 분담·협력 예산 반영 여부를 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -3356,76 +3400,21 @@
       "url": "https://www.okayafrica.com/today-in-africa-october-2-2026-ethiopia-eritrea-rift-raises-regional-war-fears-eu-suspends-aid-to-sierra-leone/1440442",
       "why": "북부(티그라이·아파르) 사업장의 접근성과 안전 계획, 현지 인력 이동 제한을 점검할 것.",
       "verified": true
-    },
-    {
-      "iso3": "IDN",
-      "date": "2026-10-01",
-      "cat": "경제",
-      "title": "인도네시아 9월 물가상승률 3.28%, 두 달 연속 상승",
-      "summary": "인도네시아 통계청(BPS) 발표에 따르면 9월 연간 물가상승률은 3.28%로 8월(3.19%)보다 높아졌다. 교통(4.84%)과 식품·음료·담배(4.37%) 부문이 높은 상승률을 보였다. 38개 주 모두 상승했고 북술라웨시가 7.59%로 가장 높았다.",
-      "source": "Katadata Databoks(BPS 자료)",
-      "url": "https://databoks.katadata.co.id/en/economics-macro/statistics/6abdeb20ad2ba/indonesias-annual-inflation-rate-rose-in-september-2026",
-      "why": "지역별 물가 편차가 커서 현지 활동비·물가연동 예산 항목을 점검할 필요가 있다.",
-      "verified": true
-    },
-    {
-      "iso3": "BGD",
-      "date": "2026-10-01",
-      "cat": "경제",
-      "title": "방글라데시 해외송금, 2026/27 회계연도 1분기 85.9억 달러",
-      "summary": "방글라데시은행은 10월 1일 7~9월 해외송금이 85억 9천만 달러를 넘었다고 밝혔다. 이는 전년 동기 75억 8천만 달러보다 13% 많은 규모다.",
-      "source": "Jago News(방글라데시은행 발표 인용)",
-      "url": "https://www.jagonews24.com/en/biz-econ/news/96680",
-      "why": "외환 유입 증가가 환율·외화 지급 여건에 미치는 영향을 사업 예산 점검 시 참고할 필요가 있다.",
-      "verified": true
-    },
-    {
-      "iso3": "TJK",
-      "date": "2026-10-01",
-      "cat": "경제",
-      "title": "타지키스탄·러시아, 2030년까지 교역 2.5배 목표",
-      "summary": "두샨베 정부간위원회에서 양국이 2030년까지 교역을 2.5배로 늘리기로 했다. 올해 상반기 교역은 25% 증가했고, 에너지·교통·디지털·원자력 협력이 논의됐다.",
-      "source": "Asia-Plus",
-      "url": "https://asiaplus.news/en/2026/10/02/tajikistan-and-russia-plan-to-increase-trade-turnover-2-5-times-by-2030/",
-      "why": "에너지·교통·디지털 분야에서 타 공여국과의 중복 여부를 사업 발굴 시 확인할 것.",
-      "verified": true
-    },
-    {
-      "iso3": "IDN",
-      "date": "2026-10-01",
-      "cat": "정치",
-      "title": "인도네시아 대통령, 신임 외교장관 임명",
-      "summary": "인도네시아 대통령이 새 외교장관을 임명했다는 보도. 본문은 확인하지 못함.",
-      "source": "U.S. News",
-      "url": "https://www.usnews.com/news/world/articles/2026-10-01/indonesia-president-appoints-new-foreign-minister",
-      "why": "외교부 라인 협의 채널과 정부간 합의 일정에 변동이 있는지 점검할 것.",
-      "verified": false
-    },
-    {
-      "iso3": "PER",
-      "date": "2026-10-01",
-      "cat": "경제",
-      "title": "페루 물가상승률, 3년 만에 최고 속도 보도",
-      "summary": "블룸버그가 페루 물가상승률이 3년 내 가장 빠르게 오르고 있다고 보도했다. 본문은 확인하지 못함.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-10-01/peru-s-inflation-accelerates-to-fastest-pace-in-three-years",
-      "why": "물가 상승이 현지 비용 가정에 미치는 영향을 점검할 것.",
-      "verified": false
     }
   ],
   "checked": {
     "NPL": "2026-12-28",
     "GHA": "2026-12-29",
     "EGY": "2026-12-30",
-    "KHM": "2026-12-24",
-    "AZE": "2026-12-24",
+    "KHM": "2026-12-31",
+    "AZE": "2026-12-31",
     "PAK": "2026-12-25",
     "LAO": "2026-12-29",
     "KGZ": "2026-12-29",
     "MNG": "2026-12-30",
     "RWA": "2026-12-30",
-    "BGD": "2026-12-24",
-    "UGA": "2026-12-24",
+    "BGD": "2026-12-31",
+    "UGA": "2026-12-31",
     "VNM": "2026-12-28",
     "SEN": "2026-12-28",
     "UZB": "2026-12-28",
@@ -3434,7 +3423,7 @@
     "ETH": "2026-12-29",
     "IDN": "2026-12-30",
     "BOL": "2026-12-30",
-    "TZA": "2026-12-24",
+    "TZA": "2026-12-31",
     "LKA": "2026-12-25",
     "KEN": "2026-12-25",
     "TJK": "2026-12-25",

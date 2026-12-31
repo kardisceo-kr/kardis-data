@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "매일 갱신되는 파일. 항목은 제목·출처·링크·두세 문장 요약만 담고 본문은 싣지 않는다. verified=false는 제목만 확인하고 본문은 읽지 못한 항목.",
   "items": [
+    {
+      "iso3": "LKA",
+      "date": "2026-12-31",
+      "cat": "재난",
+      "title": "스리랑카 재무부, 사이클론 디트와 복구사업 2027년 집행 지침…2028년 추가 재원 없어 연내 완료 요구",
+      "summary": "의회가 12월 14일 추경을 승인했고 재무부 사무차관이 예산 회람 04/2026을 내려 2027년 복구 지출은 2027년 제1호 영장에 따라 집행하도록 했다. 각 기관은 국가예산국에 자금을 요청해야 하며 진행 보고서를 제출해야 한다. 2028년에는 해당 연도 예산법 외 추가 복구 재원이 없어 사업을 2027년 안에 끝내야 한다.",
+      "source": "Ada Derana",
+      "url": "https://adaderana.lk/news/254154",
+      "why": "복구 연계 사업은 2027년 집행 일정과 자금 요청 절차에 맞는지, 2027년 말 이후 재원 공백이 없는지 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "PAK",
+      "date": "2026-12-30",
+      "cat": "경제",
+      "title": "파키스탄 재무부, 12월 물가 9.5%대 둔화 전망…11월 9.7%",
+      "summary": "재무부 월간 전망 보고서는 12월 연간 물가가 9.5~10.5% 범위에서 하단에 가까울 것으로 내다봤다. 국제 유가 하락, 안정된 식품 가격, 근원물가 둔화, 기저효과가 요인으로 꼽혔다. 11월 물가는 9.7%였다.",
+      "source": "Arab News Pakistan",
+      "url": "https://www.arabnews.pk/pakistan/pakistans-december-inflation-seen-easing-toward-95-percent-as-oil-prices-fall-3011527",
+      "why": "전망치이며 확정 통계(통계청 발표)와 다를 수 있으므로 물가 연동 비용 추정에는 발표 후 실적치로 갱신할 필요가 있다.",
+      "verified": true
+    },
     {
       "iso3": "UGA",
       "date": "2026-12-30",
@@ -11,6 +33,17 @@
       "source": "Business Times Uganda",
       "url": "https://businesstimesug.com/bou-governor-warns-inflation-will-climb-further-in-2027/",
       "why": "2027년 사업비 집행 시 현지 물가 상승과 실링화 약세를 반영한 예산 점검이 필요하다.",
+      "verified": true
+    },
+    {
+      "iso3": "PRY",
+      "date": "2026-12-29",
+      "cat": "경제",
+      "title": "파라과이 명목 GDP 약 640억 달러…CEPAL, 올해 4.5%·내년 4.0% 성장 전망",
+      "summary": "블룸버그 린에아가 전한 IMF 추정에 따르면 파라과이의 올해 명목 GDP는 약 640억 달러로 조사 대상 21개 경제 중 14위다. CEPAL은 성장률을 올해 4.5%, 2027년 4.0%로, 중앙은행은 올해 5.0%, 2027년 3.5%로 내다본다. CEPAL의 지역 평균 전망은 올해 1.9%, 내년 2.4%다.",
+      "source": "ABC Color",
+      "url": "https://www.abc.com.py/economia/2026/12/29/paraguay-con-pib-de-us-64000-millones-creceria-por-encima-del-promedio-regional/",
+      "why": "기관별 2027년 성장 전망이 3.5~4.0%로 갈리므로 사업 예산과 환율 가정을 정할 때 어느 전망을 기준으로 삼는지 확인할 필요가 있다.",
       "verified": true
     },
     {
@@ -55,6 +88,17 @@
       "source": "Kun.uz",
       "url": "https://kun.uz/en/news/2026/12/25/world-bank-offers-uzbekistan-10-year-cooperation-programs-worth-10-billion-66540",
       "why": "국제기구 장기 프로그램과 한국 사업의 분야가 겹치는지 확인할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "TJK",
+      "date": "2026-12-24",
+      "cat": "경제",
+      "title": "타지키스탄 대통령 연례 연설, 올해 성장률 8.5%·물가 3.6% 제시…2026~2030 중기개발계획 착수",
+      "summary": "라흐몬 대통령이 상·하원 합동회의 연설에서 올해 경제가 8.5% 성장해 GDP가 2,000억 소모니를 넘었다고 밝혔다. 연간 물가는 3.6%, 국가예산 수입은 650억 소모니·지출은 670억 소모니이며 지출의 44%가 사회 분야에 쓰였다고 했다. 2026~2030년 중기개발계획도 시작한다고 언급했다.",
+      "source": "Trend News Agency",
+      "url": "https://www.trend.az/casia/tajikistan/4261347.html",
+      "why": "정부 발표 수치이므로 사업 목표치·기초선에 쓰기 전 IMF·세계은행 등 외부 추정치와 대조하고, 새 중기개발계획과 사업 목표의 정합성을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -473,6 +517,17 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
       "why": "정부 예산 집행과 IMF 프로그램 승인 일정이 사업 예산 이관·대응자금 확보에 미치는 영향을 점검할 필요가 있다.",
+      "verified": true
+    },
+    {
+      "iso3": "KEN",
+      "date": "2026-12-14",
+      "cat": "경제",
+      "title": "IMF, 케냐 연례협의(Article IV) 대표단 일정 마무리…이사회 논의는 2027년 2월, 신규 프로그램은 미합의",
+      "summary": "IMF 대표단은 12월 1일부터 11일까지 케냐에서 재정·통화·환율·부채지속성 등을 협의했다. 중앙은행 총재는 이번 방문이 연례협의에 한정된다고 밝혔고 이사회 논의는 2027년 2월로 예정돼 있다. 후속 재정지원 프로그램은 합의되지 않았고 재무부 중기계획은 2030년 6월까지 신규 IMF 자금을 가정하지 않는다.",
+      "source": "IntelliNews(Yahoo Finance)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/imf-concludes-kenya-article-iv-145123375.html",
+      "why": "IMF 신규 프로그램 없이 2027년 재정을 운용하는 상황이므로 정부 분담금·세입 의존 사업의 재원 확보 일정을 점검할 필요가 있다.",
       "verified": true
     },
     {
@@ -3334,72 +3389,6 @@
       "url": "https://www.riotimesonline.com/paraguay-municipal-elections-vote-eve-preview-2026/",
       "why": "지방정부 협력 사업이 있다면 선거 결과에 따른 상대기관 변동을 점검할 것.",
       "verified": true
-    },
-    {
-      "iso3": "BOL",
-      "date": "2026-10-02",
-      "cat": "경제",
-      "title": "IMF 이사회, 볼리비아 19억 달러 확대금융 승인…연료보조금 철폐 조건",
-      "summary": "IMF 이사회가 36개월 확대금융(약 19억 달러)을 승인하고 1차분 2억 1,400만 달러를 즉시 지급했다. 조건에는 연료보조금 전면 철폐, 환율의 시장 결정, 중앙은행의 재정 대출 중단이 포함된다. 디젤 가격은 리터당 9.80볼에서 17.95볼로 올랐다.",
-      "source": "Rio Times",
-      "url": "https://www.riotimesonline.com/bolivia-imf-loan-approved-214-million-expats-2026/",
-      "why": "연료·운송비와 환율 변동이 사업비 집행 및 현지 물가에 미치는 영향을 점검할 필요가 있다.",
-      "verified": true
-    },
-    {
-      "iso3": "ETH",
-      "date": "2026-10-02",
-      "cat": "정치",
-      "title": "에티오피아·이집트, 상호 외교관 추방",
-      "summary": "에티오피아가 이집트 외교관을 기피 인물로 선언하자 이집트도 에티오피아 대사관 참사관에 같은 조치로 맞섰다. 알라마타 일대 교전으로 사흘간 민간인 52명 이상이 숨졌다는 보도가 있다.",
-      "source": "Rio Times",
-      "url": "https://www.riotimesonline.com/africa-intelligence-brief-friday-october-2-2026",
-      "why": "북부 지역 출장·현지 인력 이동 계획과 역내 정세 변화에 따른 비상연락 체계를 점검할 것.",
-      "verified": true
-    },
-    {
-      "iso3": "SEN",
-      "date": "2026-10-02",
-      "cat": "경제",
-      "title": "세네갈·IMF, 10월 6일 외부 채권자 설명회 개최",
-      "summary": "세네갈과 IMF가 10월 6일 외부 채권자를 상대로 화상 설명회를 열어 경제·재정 상황과 부채 처리 전략을 공유한다. 공식 부채 재편 협상의 시작으로 보도됐다.",
-      "source": "bne IntelliNews",
-      "url": "https://www.intellinews.com/senegal-and-imf-to-brief-external-creditors-on-october-6-as-debt-treatment-talks-begin-473036/",
-      "why": "채무 재편 진행에 따른 재정 여건이 상대기관 예산·대응자금 확보에 미치는 영향을 점검할 것.",
-      "verified": true
-    },
-    {
-      "iso3": "BOL",
-      "date": "2026-10-02",
-      "cat": "경제",
-      "title": "볼리비아, IMF 19억 달러 대출 이사회 표결 예정",
-      "summary": "IMF 이사회가 10월 2일 3년 만기 19억 달러 대출 프로그램을 표결할 예정이었다. 의회는 9월 중순 승인을 마쳤고, 경유 보조금 폐지로 경유 가격이 리터당 9.80에서 17.95볼리비아노로 올랐다. 표결 결과는 해당 기사에 없다.",
-      "source": "Rio Times",
-      "url": "https://www.riotimesonline.com/bolivia-imf-board-vote-october-2-2026/",
-      "why": "연료비 상승과 환율 변화가 사업비 산정에 미치는 영향을 점검할 것.",
-      "verified": true
-    },
-    {
-      "iso3": "TZA",
-      "date": "2026-10-02",
-      "cat": "경제",
-      "title": "세계은행, 탄자니아 경제보고서 발표",
-      "summary": "세계은행은 탄자니아의 2026년 성장률을 6.1%로 전망하고 중기 평균 6.5%를 제시했다. 보고서는 일자리 양보다 질이 과제라며 교육·기술·사회보호 투자를 권고했다.",
-      "source": "World Bank",
-      "url": "https://www.worldbank.org/en/news/press-release/2026/10/02/investing-in-better-jobs-faster-growth-new-world-bank-group-report",
-      "why": "일자리·인적자본 분야 사업 설계 시 보고서의 정책 권고와 정합성을 확인할 것.",
-      "verified": true
-    },
-    {
-      "iso3": "ETH",
-      "date": "2026-10-02",
-      "cat": "정치",
-      "title": "에리트레아, 에티오피아와 외교 관계 단절",
-      "summary": "에티오피아가 아스마라 주재 대사관을 폐쇄하고 에리트레아 외교관 10명을 추방하자, 에리트레아가 10월 1일 외교 관계를 끊었다. 티그라이 반군과 정부군의 교전 속에서 분쟁이 수단·이집트로 번질 수 있다는 경고가 나온다.",
-      "source": "OkayAfrica",
-      "url": "https://www.okayafrica.com/today-in-africa-october-2-2026-ethiopia-eritrea-rift-raises-regional-war-fears-eu-suspends-aid-to-sierra-leone/1440442",
-      "why": "북부(티그라이·아파르) 사업장의 접근성과 안전 계획, 현지 인력 이동 제한을 점검할 것.",
-      "verified": true
     }
   ],
   "checked": {
@@ -3408,7 +3397,7 @@
     "EGY": "2026-12-30",
     "KHM": "2026-12-31",
     "AZE": "2026-12-31",
-    "PAK": "2026-12-25",
+    "PAK": "2027-01-01",
     "LAO": "2026-12-29",
     "KGZ": "2026-12-29",
     "MNG": "2026-12-30",
@@ -3424,9 +3413,9 @@
     "IDN": "2026-12-30",
     "BOL": "2026-12-30",
     "TZA": "2026-12-31",
-    "LKA": "2026-12-25",
-    "KEN": "2026-12-25",
-    "TJK": "2026-12-25",
-    "PRY": "2026-12-25"
+    "LKA": "2027-01-01",
+    "KEN": "2027-01-01",
+    "TJK": "2027-01-01",
+    "PRY": "2027-01-01"
   }
 }
